@@ -42,3 +42,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 /periwinkle-theme/
+
+# Local review queue and generated media
+/.social-pilot/

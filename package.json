@@ -12,12 +12,25 @@
     "travel:snapshot": "tsx scripts/build-travel-snapshot.ts",
     "travel:verify": "tsx --env-file-if-exists=.env scripts/verify-travel.ts",
     "test:travel": "tsx --test tests/travel.test.ts",
-    "test:travel:integration": "tsx --env-file-if-exists=.env --test tests/travel.integration.test.ts"
+    "test:travel:integration": "tsx --env-file-if-exists=.env --test tests/travel.integration.test.ts",
+    "social:access": "tsx scripts/social-access.ts",
+    "social:drain": "tsx --env-file-if-exists=.env.social scripts/social.ts drain",
+    "social:pilot": "tsx --env-file-if-exists=.env.social scripts/social.ts pilot",
+    "social:seed": "tsx --env-file-if-exists=.env.social scripts/social.ts seed",
+    "social:worker": "tsx --env-file-if-exists=.env.social scripts/social.ts worker",
+    "social:sync": "tsx scripts/social-sources.ts",
+    "test:social": "tsx --test tests/social*.test.ts"
   },
   "dependencies": {
     "@ai-sdk/google": "^4.0.64",
     "@ai-sdk/react": "^4.0.96",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@fontsource/quicksand": "5.2.6",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@resvg/resvg-js": "^2.6.2",
     "ai": "^7.0.93",
+    "cheerio": "1.2.0",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.2",
     "framer-motion": "^13.2.0",
@@ -27,19 +40,23 @@
     "postgres": "^3.4.9",
     "react": "19.2.8",
     "react-dom": "19.2.8",
+    "remotion": "4.0.551",
+    "satori": "^0.67.1",
+    "sharp": "^0.35.4",
     "tailwind-merge": "^3.6.0",
     "zod": "^4.5.4"
   },
   "devDependencies": {
+    "@ffprobe-installer/ffprobe": "^2.1.2",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "drizzle-kit": "^0.31.10",
     "eslint": "^9",
     "eslint-config-next": "16.3.4",
     "tailwindcss": "^4",
-    "typescript": "^5",
-    "tsx": "^4.23.13"
+    "tsx": "^4.23.13",
+    "typescript": "^5"
   }
 }

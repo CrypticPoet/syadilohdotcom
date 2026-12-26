@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "daemons": {
+    "social-renderer": {
+      "root": ".",
+      "entrypoint": "Dockerfile.social",
+      "instances": { "iad1": 0 },
+      "resources": { "requests": { "memory": "2Gi" } },
+      "terminationGracePeriodSeconds": 300
+    }
+  }
+}

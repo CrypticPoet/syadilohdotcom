@@ -1,0 +1,41 @@
+{
+  "rome": {
+    "path": "/itineraries/italy/rome/4-days",
+    "hash": "9aad299b1a10935ecde8559cf9ba80da9d7f49272f928bfda81814c795b3a205",
+    "days": [
+      {
+        "title": "Ancient Rome, gently",
+        "morning": "Choose a timed Colosseum and Forum visit.",
+        "afternoon": "Pause for lunch, then explore Monti at your own pace.",
+        "evening": "Keep dinner close to your accommodation."
+      },
+      {
+        "title": "The historic centre",
+        "morning": "Walk a compact route around the Pantheon and nearby squares.",
+        "afternoon": "Leave time for a café break and independent exploring.",
+        "evening": "Return to one favourite square rather than adding a new excursion."
+      },
+      {
+        "title": "Gardens and art",
+        "morning": "Spend the morning in Villa Borghese; make a gallery booking if wanted.",
+        "afternoon": "Choose park time or an indoor alternative according to the weather.",
+        "evening": "Have an unhurried neighbourhood meal."
+      },
+      {
+        "title": "Across the river",
+        "morning": "Choose the Vatican museums or a shorter Prati walk, not both by default.",
+        "afternoon": "Rest before crossing towards the Tiber and Trastevere.",
+        "evening": "Finish with a riverside stroll, allowing time to pack."
+      }
+    ]
+  },
+  "paris": {
+    "path": "/flights/from/london/to/paris",
+    "hash": "2a919c64b863b8f424c68696cedb351f31a48b4f00c51d73a97c04411e205869",
+    "advice": [
+      "Compare the full cost from your home to your destination. For a short break, a closer departure airport or a more useful flight time may be worth more than a small saving on the ticket.",
+      "Price a cabin bag and your airport transfer alongside the ticket. A cheaper arrival at Beauvais can be less attractive for a two-night stay if it takes time away from the city.",
+      "Charles de Gaulle and Orly serve different sides of Paris. Pick the airport that fits your accommodation; Beauvais is a separate, more distant option and needs a longer coach transfer."
+    ]
+  }
+}

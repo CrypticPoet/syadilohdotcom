@@ -1,0 +1,14 @@
+**
+!Dockerfile.social
+!package.json
+!package-lock.json
+!tsconfig.json
+!scripts/
+!scripts/social.ts
+!src/
+!src/lib/
+!src/lib/social/
+!src/lib/social/**
+!content/
+!content/social/
+!content/social/**

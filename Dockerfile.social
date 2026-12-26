@@ -1,0 +1,23 @@
+FROM node:24-bookworm-slim
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates chromium fonts-liberation tini \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --include=dev
+
+COPY tsconfig.json ./
+COPY scripts/social.ts ./scripts/social.ts
+COPY src/lib/social ./src/lib/social
+COPY content/social ./content/social
+
+ENV NODE_ENV=production \
+    SOCIAL_PILOT=hosted \
+    SOCIAL_CACHE_BACKEND=postgres \
+    SOCIAL_CHROME_PATH=/usr/bin/chromium
+
+USER node
+ENTRYPOINT ["/usr/bin/tini", "--"]
+CMD ["node", "--import", "tsx", "scripts/social.ts", "worker"]

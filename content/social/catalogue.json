@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "holidays-spain",
+    "brand": "syadiloh",
+    "title": "Spain holidays, thoughtfully planned",
+    "subject": "Spain holidays",
+    "summary": "Explore Spain with practical neighbourhood comparisons, travel ideas, destination comparisons and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/spain",
+    "hash": "daa57facf52b05d6d6c97fbc8b821b47ba7bef9bdac5a5a0626e6ec9dc5619c9",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-spain-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Spain",
+    "subject": "Family holidays in Spain",
+    "summary": "Spain family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/spain/family",
+    "hash": "5c35953c3a7c1a838e2f8616ec91d7cfc71adc93218fc1ac1d034685570ee6f4",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-spain-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Spain",
+    "subject": "Holidays for couples in Spain",
+    "summary": "Spain couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/spain/couples",
+    "hash": "93b15feef95c4c668fbe541003288f6cffa917f7ae570148bbfb80229bb58c33",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-france",
+    "brand": "syadiloh",
+    "title": "France holidays, thoughtfully planned",
+    "subject": "France holidays",
+    "summary": "Explore France with practical neighbourhood comparisons, travel ideas, destination comparisons and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/france",
+    "hash": "a8c6320c89002896dda0503f9ea2cee931d0ff088b666106d68b4122a15a4c2c",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-france-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in France",
+    "subject": "Family holidays in France",
+    "summary": "France family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/france/family",
+    "hash": "320fd3d1b30151f523a3f8fac4feed9ecdbb881954441c44a9dc236b6ea7fff9",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-france-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in France",
+    "subject": "Holidays for couples in France",
+    "summary": "France couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/france/couples",
+    "hash": "9eef4352be7673ad99788a4f253c0be19df6d0a59131f8e57f5a5aca58b49eb0",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy",
+    "brand": "syadiloh",
+    "title": "Italy holidays, thoughtfully planned",
+    "subject": "Italy holidays",
+    "summary": "Explore Italy with practical neighbourhood comparisons, travel ideas, destination comparisons and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/italy",
+    "hash": "d89e07dfd1bb6b0bd7bb13baa93a3744cd0ac47db2d8311995e305ec2a1a6fd6",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Italy",
+    "subject": "Family holidays in Italy",
+    "summary": "Italy family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/italy/family",
+    "hash": "44110f682127016da5489c0fe43310f67f7d80583ca8dd171b079573d175b383",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Italy",
+    "subject": "Holidays for couples in Italy",
+    "summary": "Italy couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/italy/couples",
+    "hash": "cfda7dedc62f24046e114d6ddcac2d0c50730811a6ea618f4de34e409ee0aaa0",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-portugal",
+    "brand": "syadiloh",
+    "title": "Portugal holidays, thoughtfully planned",
+    "subject": "Portugal holidays",
+    "summary": "Explore Portugal with practical neighbourhood comparisons, travel ideas, destination comparisons and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/portugal",
+    "hash": "8775fd7dc0b36440e5edeac779407c71c08a1d5acbcaf7f6b6ebe6a4e81bed6c",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-portugal-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Portugal",
+    "subject": "Family holidays in Portugal",
+    "summary": "Portugal family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/portugal/family",
+    "hash": "53fc5a715b71548d20f44d258b652933139fdc7631da2914ec5dbcb195f412c1",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-portugal-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Portugal",
+    "subject": "Holidays for couples in Portugal",
+    "summary": "Portugal couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/portugal/couples",
+    "hash": "1c864874047d1d707c2f7777521578b60852b38c8687dcee323dd3df578a868f",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-greece",
+    "brand": "syadiloh",
+    "title": "Greece holidays, thoughtfully planned",
+    "subject": "Greece holidays",
+    "summary": "Explore Greece with practical neighbourhood comparisons, travel ideas, destination comparisons and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/greece",
+    "hash": "9db8790464aa862b15f73f1e3389b58907f4258236a8d38c607d05397c8ebc56",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-greece-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Greece",
+    "subject": "Family holidays in Greece",
+    "summary": "Greece family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/greece/family",
+    "hash": "8f2334819a2ff1de66c8542bb766eba1d5952901bb11ca17922407dea39b2572",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-greece-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Greece",
+    "subject": "Holidays for couples in Greece",
+    "summary": "Greece couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/greece/couples",
+    "hash": "3627d38c63780952b0864fb5d79535773ddb046cac520b04085e5b6417d935a4",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy-rome",
+    "brand": "syadiloh",
+    "title": "Rome holidays, thoughtfully planned",
+    "subject": "Rome holidays",
+    "summary": "Explore Rome with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/italy/rome",
+    "hash": "c113ad84655851dd1790d96799c44aa7b2604b82187c7b442518b6702ad43f17",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy-rome-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Rome",
+    "subject": "Family holidays in Rome",
+    "summary": "Rome family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/italy/rome/family",
+    "hash": "2341db061536e4736a209593f60883a5c11199c8dd5360f579b3d4b4b20dc671",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy-rome-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Rome",
+    "subject": "Holidays for couples in Rome",
+    "summary": "Rome couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/italy/rome/couples",
+    "hash": "40410ca942901e787d72b10acb364d2b05eaab3b8849578a839ef90b98596a4a",
+    "keywords": ""
+  },
+  {
+    "id": "rome",
+    "brand": "syadiloh",
+    "title": "Rome in four days",
+    "subject": "4 days in Rome",
+    "summary": "Plan 4 days in Rome with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/italy/rome/4-days",
+    "hash": "9aad299b1a10935ecde8559cf9ba80da9d7f49272f928bfda81814c795b3a205",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy-florence",
+    "brand": "syadiloh",
+    "title": "Florence holidays, thoughtfully planned",
+    "subject": "Florence holidays",
+    "summary": "Explore Florence with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/italy/florence",
+    "hash": "fd0171d07ad61b995d9e3dda2dce566ad5eaedfaefa573131f6e15d1f8885c0c",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-italy-florence-3-days",
+    "brand": "syadiloh",
+    "title": "3 days in Florence: a relaxed itinerary",
+    "subject": "3 days in Florence",
+    "summary": "Plan 3 days in Florence with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/italy/florence/3-days",
+    "hash": "9717320c2d8e88ce9c6c12be074f2f7d1b9afd5399dcb5ee3e1f1a43472c6b9c",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy-venice",
+    "brand": "syadiloh",
+    "title": "Venice holidays, thoughtfully planned",
+    "subject": "Venice holidays",
+    "summary": "Explore Venice with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/italy/venice",
+    "hash": "1703996eeddcde3dbf2b6f36575cd0796e8fdf505df1e96fe655f2c089388c7b",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-italy-venice-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Venice",
+    "subject": "Holidays for couples in Venice",
+    "summary": "Venice couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/italy/venice/couples",
+    "hash": "3870af2d9b0e9550c8e5f3e1a53418ac875005267a5b1fef5090d164d28cc7ad",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-italy-venice-3-days",
+    "brand": "syadiloh",
+    "title": "3 days in Venice: a relaxed itinerary",
+    "subject": "3 days in Venice",
+    "summary": "Plan 3 days in Venice with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/italy/venice/3-days",
+    "hash": "998676288cd277685d9d78840aab171049806025d6e2bd552344c758340f3b2b",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-france-paris",
+    "brand": "syadiloh",
+    "title": "Paris holidays, thoughtfully planned",
+    "subject": "Paris holidays",
+    "summary": "Explore Paris with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/france/paris",
+    "hash": "a5ea5503233ae1c53e5a02b7cec0d713afce252accf339c4f3c29396f9de0232",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-france-paris-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Paris",
+    "subject": "Family holidays in Paris",
+    "summary": "Paris family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/france/paris/family",
+    "hash": "7255b7d7e99485676ec56340e53575cedf4ce9076ef4227ffdf1c8876047584a",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-france-paris-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Paris",
+    "subject": "Holidays for couples in Paris",
+    "summary": "Paris couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/france/paris/couples",
+    "hash": "8ea0546c39c870238a52d387bbd39cb6d694bd8d3f2ee952dd2ae6b4217eb88b",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-france-paris-4-days",
+    "brand": "syadiloh",
+    "title": "4 days in Paris: a relaxed itinerary",
+    "subject": "4 days in Paris",
+    "summary": "Plan 4 days in Paris with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/france/paris/4-days",
+    "hash": "bd80e5143dc3121f1be839658ed4667af1467e7711cd25feb687caace45e39ad",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-france-nice",
+    "brand": "syadiloh",
+    "title": "Nice holidays, thoughtfully planned",
+    "subject": "Nice holidays",
+    "summary": "Explore Nice with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/france/nice",
+    "hash": "b7aeffac32b2da295eae4d7c0df086e1bde2dbc137c91b43340bbe36e6a17bc3",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-france-nice-4-days",
+    "brand": "syadiloh",
+    "title": "4 days in Nice: a relaxed itinerary",
+    "subject": "4 days in Nice",
+    "summary": "Plan 4 days in Nice with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/france/nice/4-days",
+    "hash": "f2e3e7f29380cfafebc6ee91dbb403c46fa3302c872c50caac6a1ce2181a700f",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-france-lyon",
+    "brand": "syadiloh",
+    "title": "Lyon holidays, thoughtfully planned",
+    "subject": "Lyon holidays",
+    "summary": "Explore Lyon with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/france/lyon",
+    "hash": "ead95bef4b3f939fff0aa72edb461c45d294aceca7ecde9cb31c254cb683876c",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-spain-barcelona",
+    "brand": "syadiloh",
+    "title": "Barcelona holidays, thoughtfully planned",
+    "subject": "Barcelona holidays",
+    "summary": "Explore Barcelona with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/spain/barcelona",
+    "hash": "2e5082b3c352f6763aeb45376cff1f0fec531b32587a2c7c29bda4c3a24a69c5",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-spain-barcelona-4-days",
+    "brand": "syadiloh",
+    "title": "4 days in Barcelona: a relaxed itinerary",
+    "subject": "4 days in Barcelona",
+    "summary": "Plan 4 days in Barcelona with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/spain/barcelona/4-days",
+    "hash": "095c37e3fc7083b8a1766593e2ed228fccbcc4f3e7068380ef116948f1871e8e",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-spain-seville",
+    "brand": "syadiloh",
+    "title": "Seville holidays, thoughtfully planned",
+    "subject": "Seville holidays",
+    "summary": "Explore Seville with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/spain/seville",
+    "hash": "98390dc1f5a4864bf1ce1b84a3f42977726cf0f9c3bcf0e5ec5a2b2e1a4ddf58",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-spain-seville-3-days",
+    "brand": "syadiloh",
+    "title": "3 days in Seville: a relaxed itinerary",
+    "subject": "3 days in Seville",
+    "summary": "Plan 3 days in Seville with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/spain/seville/3-days",
+    "hash": "8eabc07c4f1118d06851cbcd437d7e9a5a90a8cf3ef7c03a454f202d9afbe30c",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-spain-mallorca",
+    "brand": "syadiloh",
+    "title": "Mallorca holidays, thoughtfully planned",
+    "subject": "Mallorca holidays",
+    "summary": "Explore Mallorca with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/spain/mallorca",
+    "hash": "1e1f4d98ee60d323c88a7686ba1803e862ca69ac909bd419b1003613a9d5db16",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-spain-mallorca-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Mallorca",
+    "subject": "Family holidays in Mallorca",
+    "summary": "Mallorca family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/spain/mallorca/family",
+    "hash": "5a0e66109b42abac7bb50a7421a6140ad54d5e1201a00bb1c47b325bca721651",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-portugal-lisbon",
+    "brand": "syadiloh",
+    "title": "Lisbon holidays, thoughtfully planned",
+    "subject": "Lisbon holidays",
+    "summary": "Explore Lisbon with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/portugal/lisbon",
+    "hash": "3fcc067afe2dec383299113ee9471b3a06df7c2150f8b28ade389820f9fbb09f",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-portugal-lisbon-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Lisbon",
+    "subject": "Holidays for couples in Lisbon",
+    "summary": "Lisbon couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/portugal/lisbon/couples",
+    "hash": "7d5183759b316faec90ae8b7e64e6ff3fb87e5e32157851d60bf7748592a90a9",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-portugal-lisbon-4-days",
+    "brand": "syadiloh",
+    "title": "4 days in Lisbon: a relaxed itinerary",
+    "subject": "4 days in Lisbon",
+    "summary": "Plan 4 days in Lisbon with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/portugal/lisbon/4-days",
+    "hash": "a97373e6871036a732f953ec6627c987931d35381a66ee49824db8b927db3661",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-portugal-porto",
+    "brand": "syadiloh",
+    "title": "Porto holidays, thoughtfully planned",
+    "subject": "Porto holidays",
+    "summary": "Explore Porto with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/portugal/porto",
+    "hash": "90888edcca31109b541de34c7ef78114dd462fad223f7744a120d3ecf0be8f0b",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-portugal-porto-3-days",
+    "brand": "syadiloh",
+    "title": "3 days in Porto: a relaxed itinerary",
+    "subject": "3 days in Porto",
+    "summary": "Plan 3 days in Porto with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/portugal/porto/3-days",
+    "hash": "5dda44ec2b9721596e1d248b6e4214848f75709a08498b41e0b9a7394b6f6a29",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-portugal-algarve",
+    "brand": "syadiloh",
+    "title": "Algarve holidays, thoughtfully planned",
+    "subject": "Algarve holidays",
+    "summary": "Explore Algarve with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/portugal/algarve",
+    "hash": "f121984f42ec33c005497ee4c3f9065869c462b139128301ec5346c1ff3a61ba",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-portugal-algarve-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Algarve",
+    "subject": "Family holidays in Algarve",
+    "summary": "Algarve family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/portugal/algarve/family",
+    "hash": "5a9e1ea660c64ab0d398d417fded698461e01c30c95f0d39a5f9e68719aabbeb",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-greece-athens",
+    "brand": "syadiloh",
+    "title": "Athens holidays, thoughtfully planned",
+    "subject": "Athens holidays",
+    "summary": "Explore Athens with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/greece/athens",
+    "hash": "46e15abd54c45d12d7694da4e11341813f8b3a2a10fc023f3829d24fa48e50f7",
+    "keywords": ""
+  },
+  {
+    "id": "itineraries-greece-athens-3-days",
+    "brand": "syadiloh",
+    "title": "3 days in Athens: a relaxed itinerary",
+    "subject": "3 days in Athens",
+    "summary": "Plan 3 days in Athens with a day-by-day itinerary, realistic pacing, neighbourhood advice and monthly climate averages. Tailor the trip with Syadiloh.",
+    "path": "/itineraries/greece/athens/3-days",
+    "hash": "51133661dedb06f769dc260b007613f15fb493de31cfa4e1012c72d9d7a088e3",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-greece-crete",
+    "brand": "syadiloh",
+    "title": "Crete holidays, thoughtfully planned",
+    "subject": "Crete holidays",
+    "summary": "Explore Crete with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/greece/crete",
+    "hash": "2894608632847d85117629c4c1ac25da3dcff1efaf315e478030f719ebabe59f",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-greece-crete-family",
+    "brand": "syadiloh",
+    "title": "Family holidays in Crete",
+    "subject": "Family holidays in Crete",
+    "summary": "Crete family holiday ideas with child-friendly pacing and practical planning. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/greece/crete/family",
+    "hash": "99d166696fc098a5abeefeae95c3dd9a6bf069b717d7a20bf290d0d0f8be8c22",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-greece-corfu",
+    "brand": "syadiloh",
+    "title": "Corfu holidays, thoughtfully planned",
+    "subject": "Corfu holidays",
+    "summary": "Explore Corfu with practical neighbourhood comparisons, travel ideas, monthly climate averages and a personalised itinerary request for UK travellers.",
+    "path": "/holidays/greece/corfu",
+    "hash": "7e52f87f9da9c6918cb31d8c82889a9afa55b8a430a11d01cd6c9493bf6694c8",
+    "keywords": ""
+  },
+  {
+    "id": "holidays-greece-corfu-couples",
+    "brand": "syadiloh",
+    "title": "Holidays for couples in Corfu",
+    "subject": "Holidays for couples in Corfu",
+    "summary": "Corfu couples holiday ideas with unhurried experiences and thoughtful places to stay. Explore a suggested trip and request your own itinerary.",
+    "path": "/holidays/greece/corfu/couples",
+    "hash": "d0da3d7f51ee4e4921f9b04def5f53308e073f60f70e44065e40ee2755744887",
+    "keywords": ""
+  },
+  {
+    "id": "flights",
+    "brand": "sthgilf",
+    "title": "Flights from the UK: choose your next destination",
+    "subject": "Flights from the UK",
+    "summary": "Compare departure cities and destinations with sourced flight planning guides, airport advice and monthly climate information.",
+    "path": "/flights",
+    "hash": "5bc178c27b7f0c14e4672759f5aff3d2e0f05b703bdab1c674e821aa8205d543",
+    "keywords": ""
+  },
+  {
+    "id": "flights-from-london",
+    "brand": "sthgilf",
+    "title": "Cheap flights from London: destinations and airport guide",
+    "subject": "Cheap flights from London",
+    "summary": "Explore flights from London, compare destination and airport choices, and plan a flight enquiry around your dates and budget.",
+    "path": "/flights/from/london",
+    "hash": "425dff0e8626a45ddbaeda57c769672caa5264f809b5b376812a092f75d9c2b5",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend"
+  },
+  {
+    "id": "flights-from-manchester",
+    "brand": "sthgilf",
+    "title": "Cheap flights from Manchester: destinations and airport guide",
+    "subject": "Cheap flights from Manchester",
+    "summary": "Explore flights from Manchester, compare destination and airport choices, and plan a flight enquiry around your dates and budget.",
+    "path": "/flights/from/manchester",
+    "hash": "f3e7f03a37a79bb5c252aa220ed2ab30380ee06ee29e8045263ef0f1660c50d5",
+    "keywords": "MAN Manchester Airport"
+  },
+  {
+    "id": "flights-from-birmingham",
+    "brand": "sthgilf",
+    "title": "Cheap flights from Birmingham: destinations and airport guide",
+    "subject": "Cheap flights from Birmingham",
+    "summary": "Explore flights from Birmingham, compare destination and airport choices, and plan a flight enquiry around your dates and budget.",
+    "path": "/flights/from/birmingham",
+    "hash": "f0ba85342cd4329156ebf451023315a07c45ba6c86e454ac0bbe449f0a646633",
+    "keywords": "BHX Birmingham Airport"
+  },
+  {
+    "id": "flights-from-edinburgh",
+    "brand": "sthgilf",
+    "title": "Cheap flights from Edinburgh: destinations and airport guide",
+    "subject": "Cheap flights from Edinburgh",
+    "summary": "Explore flights from Edinburgh, compare destination and airport choices, and plan a flight enquiry around your dates and budget.",
+    "path": "/flights/from/edinburgh",
+    "hash": "de0a32333a5833c1dc705d053622915a26be67bee4066d9352953b8116070fee",
+    "keywords": "EDI Edinburgh Airport"
+  },
+  {
+    "id": "flights-from-glasgow",
+    "brand": "sthgilf",
+    "title": "Cheap flights from Glasgow: destinations and airport guide",
+    "subject": "Cheap flights from Glasgow",
+    "summary": "Explore flights from Glasgow, compare destination and airport choices, and plan a flight enquiry around your dates and budget.",
+    "path": "/flights/from/glasgow",
+    "hash": "1d0bc4b52335896ec1df1bc14b82213940a8782cd2cf8b31b6b0d0385714a1da",
+    "keywords": "GLA Glasgow Airport"
+  },
+  {
+    "id": "flights-to-paris",
+    "brand": "sthgilf",
+    "title": "Flights to Paris: airports, prices and best time to visit",
+    "subject": "Flights to Paris",
+    "summary": "Plan flights to Paris from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/paris",
+    "hash": "e77b17985a7f637053a146d84f2b4e932469bc9540d103c95bf0d0d5fba23430",
+    "keywords": "CDG Paris Charles de Gaulle ORY Paris Orly BVA Paris Beauvais"
+  },
+  {
+    "id": "flights-to-rome",
+    "brand": "sthgilf",
+    "title": "Flights to Rome: airports, prices and best time to visit",
+    "subject": "Flights to Rome",
+    "summary": "Plan flights to Rome from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/rome",
+    "hash": "19d285fef1cbcfc6a5dc227d0ec6fa3466cb115beeb8eb5b519b6ed10104bb45",
+    "keywords": "FCO Rome Fiumicino CIA Rome Ciampino"
+  },
+  {
+    "id": "flights-to-barcelona",
+    "brand": "sthgilf",
+    "title": "Flights to Barcelona: airports, prices and best time to visit",
+    "subject": "Flights to Barcelona",
+    "summary": "Plan flights to Barcelona from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/barcelona",
+    "hash": "4549c90dac35fbde48482b95d407b12c6a2503bdcb762e9bc077a350353300e2",
+    "keywords": "BCN Barcelona El Prat GRO Girona Costa Brava REU Reus"
+  },
+  {
+    "id": "flights-to-amsterdam",
+    "brand": "sthgilf",
+    "title": "Flights to Amsterdam: airports, prices and best time to visit",
+    "subject": "Flights to Amsterdam",
+    "summary": "Plan flights to Amsterdam from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/amsterdam",
+    "hash": "1402c92c09e306624407dd62dab01a4d5897283fa8ff6536c0aa85308131f491",
+    "keywords": "AMS Amsterdam Schiphol"
+  },
+  {
+    "id": "flights-to-dubai",
+    "brand": "sthgilf",
+    "title": "Flights to Dubai: airports, prices and best time to visit",
+    "subject": "Flights to Dubai",
+    "summary": "Plan flights to Dubai from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/dubai",
+    "hash": "4527b1b6ea480ed3f79ba3783460cb5ddc2c5e058a9a5928ee2cd9bd770db1cf",
+    "keywords": "DXB Dubai International DWC Al Maktoum International"
+  },
+  {
+    "id": "flights-to-tokyo",
+    "brand": "sthgilf",
+    "title": "Flights to Tokyo: airports, prices and best time to visit",
+    "subject": "Flights to Tokyo",
+    "summary": "Plan flights to Tokyo from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/tokyo",
+    "hash": "4a47a9d75e28151ddd9d00bc07df7fc59c8d0a6007ceee9191b44841686112a4",
+    "keywords": "HND Tokyo Haneda NRT Tokyo Narita"
+  },
+  {
+    "id": "flights-to-singapore",
+    "brand": "sthgilf",
+    "title": "Flights to Singapore: airports, prices and best time to visit",
+    "subject": "Flights to Singapore",
+    "summary": "Plan flights to Singapore from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/singapore",
+    "hash": "6f5f53c822a69d2917a84e6e8feb2333f21be973b8d51f7ca6d83119e3d2c91f",
+    "keywords": "SIN Singapore Changi"
+  },
+  {
+    "id": "flights-to-seoul",
+    "brand": "sthgilf",
+    "title": "Flights to Seoul: airports, prices and best time to visit",
+    "subject": "Flights to Seoul",
+    "summary": "Plan flights to Seoul from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/seoul",
+    "hash": "18a9f43ddae7a55e0cd15f508a13d166b26030fc4f18d064a7cf1e65bd0ba916",
+    "keywords": "ICN Seoul Incheon GMP Seoul Gimpo"
+  },
+  {
+    "id": "flights-to-new-york",
+    "brand": "sthgilf",
+    "title": "Flights to New York: airports, prices and best time to visit",
+    "subject": "Flights to New York",
+    "summary": "Plan flights to New York from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/new-york",
+    "hash": "f7fb509127e08a302f0006ade3572dc98d7caa20879701988fc1dc1ae673248b",
+    "keywords": "JFK New York JFK EWR Newark Liberty LGA New York LaGuardia"
+  },
+  {
+    "id": "flights-to-sydney",
+    "brand": "sthgilf",
+    "title": "Flights to Sydney: airports, prices and best time to visit",
+    "subject": "Flights to Sydney",
+    "summary": "Plan flights to Sydney from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/sydney",
+    "hash": "6dfdc7f942bb2f4302128168b94a1061f0e1fba214e9c35c33cdab9d9c5064fc",
+    "keywords": "SYD Sydney Kingsford Smith"
+  },
+  {
+    "id": "flights-to-bali",
+    "brand": "sthgilf",
+    "title": "Flights to Bali (Denpasar): airports, prices and best time to visit",
+    "subject": "Flights to Bali (Denpasar)",
+    "summary": "Plan flights to Bali (Denpasar) from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/bali",
+    "hash": "86aef31149fc21872191f956b7b64491b25e1fd8b1e83928e91331a24fdb1caf",
+    "keywords": "DPS Bali Ngurah Rai"
+  },
+  {
+    "id": "flights-to-cape-town",
+    "brand": "sthgilf",
+    "title": "Flights to Cape Town: airports, prices and best time to visit",
+    "subject": "Flights to Cape Town",
+    "summary": "Plan flights to Cape Town from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/cape-town",
+    "hash": "413397dd9c0f7cec9033d5aed14e25a0785bf0602a8d807c998101eafdcfafe2",
+    "keywords": "CPT Cape Town International"
+  },
+  {
+    "id": "flights-to-lagos",
+    "brand": "sthgilf",
+    "title": "Flights to Lagos: airports, prices and best time to visit",
+    "subject": "Flights to Lagos",
+    "summary": "Plan flights to Lagos from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/lagos",
+    "hash": "6b166b6fde7dcb6bea948c1b60092e73a5dc83aa5512962c9a31a89b7c17386a",
+    "keywords": "LOS Murtala Muhammed International Airport"
+  },
+  {
+    "id": "flights-to-accra",
+    "brand": "sthgilf",
+    "title": "Flights to Accra: airports, prices and best time to visit",
+    "subject": "Flights to Accra",
+    "summary": "Plan flights to Accra from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/accra",
+    "hash": "00e39530b9445c00d371835d2f9a7c5b4d91396d9cf30382ba89fb0536ed259d",
+    "keywords": "ACC Kotoka International Airport"
+  },
+  {
+    "id": "flights-to-abidjan",
+    "brand": "sthgilf",
+    "title": "Flights to Abidjan: airports, prices and best time to visit",
+    "subject": "Flights to Abidjan",
+    "summary": "Plan flights to Abidjan from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/abidjan",
+    "hash": "32fbbcc8649a4c05c29498c308e954d9b1d79ed3bdf24007bf3238d73ce0c5ec",
+    "keywords": "ABJ Félix-Houphouët-Boigny International Airport"
+  },
+  {
+    "id": "flights-to-dakar",
+    "brand": "sthgilf",
+    "title": "Flights to Dakar: airports, prices and best time to visit",
+    "subject": "Flights to Dakar",
+    "summary": "Plan flights to Dakar from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/dakar",
+    "hash": "2a76a8ce9d6953cb2082688359fb2a927ea5e985f05e5286aba7d5b9e0f126aa",
+    "keywords": "DSS Blaise Diagne International Airport"
+  },
+  {
+    "id": "flights-to-freetown",
+    "brand": "sthgilf",
+    "title": "Flights to Freetown: airports, prices and best time to visit",
+    "subject": "Flights to Freetown",
+    "summary": "Plan flights to Freetown from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/freetown",
+    "hash": "54dd68683d4f67b0be988c060a8a417f73c7767ecd5e1421b0cd0f554ddceb69",
+    "keywords": "FNA Lungi International Airport"
+  },
+  {
+    "id": "flights-to-port-harcourt",
+    "brand": "sthgilf",
+    "title": "Flights to Port Harcourt: airports, prices and best time to visit",
+    "subject": "Flights to Port Harcourt",
+    "summary": "Plan flights to Port Harcourt from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/port-harcourt",
+    "hash": "9f2805020125b4fe2b6c0f2f5a940cbd898f996d91716257495f058ef2a6f866",
+    "keywords": "PHC Port Harcourt International Airport"
+  },
+  {
+    "id": "flights-to-sao-tome",
+    "brand": "sthgilf",
+    "title": "Flights to São Tomé: airports, prices and best time to visit",
+    "subject": "Flights to São Tomé",
+    "summary": "Plan flights to São Tomé from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/sao-tome",
+    "hash": "cb07334c41f997057ddfad5802270458cf46b1c6de76fff492b6186d7b7d6cdb",
+    "keywords": "TMS São Tomé International Airport"
+  },
+  {
+    "id": "flights-to-nairobi",
+    "brand": "sthgilf",
+    "title": "Flights to Nairobi: airports, prices and best time to visit",
+    "subject": "Flights to Nairobi",
+    "summary": "Plan flights to Nairobi from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/nairobi",
+    "hash": "6aecac23d71d36e0ef512c2a06a5337d086d06be6cc95410f684845f0a08102d",
+    "keywords": "NBO Jomo Kenyatta International Airport WIL Nairobi Wilson Airport"
+  },
+  {
+    "id": "flights-to-addis-ababa",
+    "brand": "sthgilf",
+    "title": "Flights to Addis Ababa: airports, prices and best time to visit",
+    "subject": "Flights to Addis Ababa",
+    "summary": "Plan flights to Addis Ababa from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/addis-ababa",
+    "hash": "48248490512b3be35d45126dbf10ccf87c480534209a1c1f3e3fa802436efc28",
+    "keywords": "ADD Addis Ababa Bole International Airport"
+  },
+  {
+    "id": "flights-to-dar-es-salaam",
+    "brand": "sthgilf",
+    "title": "Flights to Dar es Salaam: airports, prices and best time to visit",
+    "subject": "Flights to Dar es Salaam",
+    "summary": "Plan flights to Dar es Salaam from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/dar-es-salaam",
+    "hash": "ee5dc8c7fef153356c02c01f1a35719731127417d15f0a3e4aa45be072b6f734",
+    "keywords": "DAR Julius Nyerere International Airport"
+  },
+  {
+    "id": "flights-to-kigali",
+    "brand": "sthgilf",
+    "title": "Flights to Kigali: airports, prices and best time to visit",
+    "subject": "Flights to Kigali",
+    "summary": "Plan flights to Kigali from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/kigali",
+    "hash": "d994d487419c1a671f978e3a9e2be9b3843ba35eeebd7b3de24449dcb457d9bb",
+    "keywords": "KGL Kigali International Airport"
+  },
+  {
+    "id": "flights-to-mombasa",
+    "brand": "sthgilf",
+    "title": "Flights to Mombasa: airports, prices and best time to visit",
+    "subject": "Flights to Mombasa",
+    "summary": "Plan flights to Mombasa from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/mombasa",
+    "hash": "1ebdf45ecf2da32bc24b5132d4baf3fc24e6c017946ee0326f9dbc75c1b5b1bc",
+    "keywords": "MBA Moi International Airport"
+  },
+  {
+    "id": "flights-to-harare",
+    "brand": "sthgilf",
+    "title": "Flights to Harare: airports, prices and best time to visit",
+    "subject": "Flights to Harare",
+    "summary": "Plan flights to Harare from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/harare",
+    "hash": "d8fe38153ce50a0645b213af6b53d1046f9916b8b1b30f0ef988e00e8f00fd25",
+    "keywords": "HRE Robert Gabriel Mugabe International Airport"
+  },
+  {
+    "id": "flights-to-victoria-falls",
+    "brand": "sthgilf",
+    "title": "Flights to Victoria Falls: airports, prices and best time to visit",
+    "subject": "Flights to Victoria Falls",
+    "summary": "Plan flights to Victoria Falls from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/victoria-falls",
+    "hash": "950128bf9bf8630e07425b6162e8ba2248f52a7b7e5e6aa3304e3136d54fcf91",
+    "keywords": "VFA Victoria Falls International Airport"
+  },
+  {
+    "id": "flights-to-lusaka",
+    "brand": "sthgilf",
+    "title": "Flights to Lusaka: airports, prices and best time to visit",
+    "subject": "Flights to Lusaka",
+    "summary": "Plan flights to Lusaka from UK cities. Compare researched airline options, airport transfers, fare guidance and seasonal weather.",
+    "path": "/flights/to/lusaka",
+    "hash": "3c1cbb9878a94b97c2a7f533d0eb0345c2d39889cf0ecc930f4cb3f98cec5550",
+    "keywords": "LUN Kenneth Kaunda International Airport"
+  },
+  {
+    "id": "paris",
+    "brand": "sthgilf",
+    "title": "London to Paris",
+    "subject": "London to Paris",
+    "summary": "Plan London to Paris flights around the full journey, from London Heathrow access to your arrival transfer. For a short Paris break, the arrival airport and transfer can matter as much as the headline fare.",
+    "path": "/flights/from/london/to/paris",
+    "hash": "2a919c64b863b8f424c68696cedb351f31a48b4f00c51d73a97c04411e205869",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend CDG Paris Charles de Gaulle ORY Paris Orly BVA Paris Beauvais"
+  },
+  {
+    "id": "flights-from-london-to-rome",
+    "brand": "sthgilf",
+    "title": "London to Rome flights: compare your options",
+    "subject": "London to Rome",
+    "summary": "Plan London to Rome flights around the full journey, from London Heathrow access to your arrival transfer. Rome rewards a flight that leaves time and energy for walking.",
+    "path": "/flights/from/london/to/rome",
+    "hash": "e963a029224e02163ec0a4d0142f28707948dbe2a680b9a1df393fe065e613ce",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend FCO Rome Fiumicino CIA Rome Ciampino"
+  },
+  {
+    "id": "flights-from-london-to-barcelona",
+    "brand": "sthgilf",
+    "title": "London to Barcelona flights: compare your options",
+    "subject": "London to Barcelona",
+    "summary": "Plan London to Barcelona flights around the full journey, from London Heathrow access to your arrival transfer. Barcelona combines a city break with time by the sea.",
+    "path": "/flights/from/london/to/barcelona",
+    "hash": "d098aa88ddb21cd65002586d58c25e96bc67dc0aaebe31daed91933b4825b181",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend BCN Barcelona El Prat GRO Girona Costa Brava REU Reus"
+  },
+  {
+    "id": "flights-from-london-to-amsterdam",
+    "brand": "sthgilf",
+    "title": "London to Amsterdam flights: compare your options",
+    "subject": "London to Amsterdam",
+    "summary": "Plan London to Amsterdam flights around the full journey, from London Heathrow access to your arrival transfer. Amsterdam is a compact city-break choice where airport access is relatively straightforward.",
+    "path": "/flights/from/london/to/amsterdam",
+    "hash": "2f80f69f852aad3d10b7df95101d0c30f2adeeaf957adf9c38f9ea2c31d577ab",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend AMS Amsterdam Schiphol"
+  },
+  {
+    "id": "flights-from-london-to-dubai",
+    "brand": "sthgilf",
+    "title": "London to Dubai flights: compare your options",
+    "subject": "London to Dubai",
+    "summary": "Plan London to Dubai flights around the full journey, from London Heathrow access to your arrival transfer. Dubai flight planning starts with the right airport and arrival time.",
+    "path": "/flights/from/london/to/dubai",
+    "hash": "fdb6d0119221c48066d5e9badd8e8eaaa94df7fd18f8ab35b53a1f21ceb09b6c",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend DXB Dubai International DWC Al Maktoum International"
+  },
+  {
+    "id": "flights-from-london-to-tokyo",
+    "brand": "sthgilf",
+    "title": "London to Tokyo flights: compare your options",
+    "subject": "London to Tokyo",
+    "summary": "Plan London to Tokyo flights around the full journey, from London Heathrow access to your arrival transfer. Tokyo is easier to plan when you compare Haneda and Narita alongside the flight itself.",
+    "path": "/flights/from/london/to/tokyo",
+    "hash": "5473fc9ee74fc1a9ffb0db91c49613a0fc9371c748d2f3d5bd37a460edf1e5c5",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend HND Tokyo Haneda NRT Tokyo Narita"
+  },
+  {
+    "id": "flights-from-london-to-singapore",
+    "brand": "sthgilf",
+    "title": "London to Singapore flights: compare your options",
+    "subject": "London to Singapore",
+    "summary": "Plan London to Singapore flights around the full journey, from London Heathrow access to your arrival transfer. Singapore works as a destination or a planned stopover.",
+    "path": "/flights/from/london/to/singapore",
+    "hash": "78e5363f8fd5d51f05cb8d698cd75830569a9f27b36705334bfb23867b4a7622",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend SIN Singapore Changi"
+  },
+  {
+    "id": "flights-from-london-to-seoul",
+    "brand": "sthgilf",
+    "title": "London to Seoul flights: compare your options",
+    "subject": "London to Seoul",
+    "summary": "Plan London to Seoul flights around the full journey, from London Heathrow access to your arrival transfer. Seoul flight choices should account for the arrival airport and an overnight journey.",
+    "path": "/flights/from/london/to/seoul",
+    "hash": "957097eef2236fd91c865025c3bde5f24d583aef2a64a821db843dfe5a0f829d",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend ICN Seoul Incheon GMP Seoul Gimpo"
+  },
+  {
+    "id": "flights-from-london-to-new-york",
+    "brand": "sthgilf",
+    "title": "London to New York flights: compare your options",
+    "subject": "London to New York",
+    "summary": "Plan London to New York flights around the full journey, from London Heathrow access to your arrival transfer. New York airport choice depends on which borough you are staying in.",
+    "path": "/flights/from/london/to/new-york",
+    "hash": "69411c3a3fca5f3985c006b0db09a563f1d5f75791c68d6fb8775f91552bfbfb",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend JFK New York JFK EWR Newark Liberty LGA New York LaGuardia"
+  },
+  {
+    "id": "flights-from-london-to-sydney",
+    "brand": "sthgilf",
+    "title": "London to Sydney flights: compare your options",
+    "subject": "London to Sydney",
+    "summary": "Plan London to Sydney flights around the full journey, from London Heathrow access to your arrival transfer. A Sydney trip is shaped by the long journey and the date you arrive.",
+    "path": "/flights/from/london/to/sydney",
+    "hash": "f795709690251ce646721f89541328c7994232bd3bbaacadf78d46979636486d",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend SYD Sydney Kingsford Smith"
+  },
+  {
+    "id": "flights-from-london-to-bali",
+    "brand": "sthgilf",
+    "title": "London to Bali (Denpasar) flights: compare your options",
+    "subject": "London to Bali (Denpasar)",
+    "summary": "Plan London to Bali (Denpasar) flights around the full journey, from London Heathrow access to your arrival transfer. For Bali, compare the flight with the journey to your chosen base.",
+    "path": "/flights/from/london/to/bali",
+    "hash": "74d472dac135071ee957bd0907ea52af4013ede90dc08d6c74355097003614c7",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend DPS Bali Ngurah Rai"
+  },
+  {
+    "id": "flights-from-london-to-cape-town",
+    "brand": "sthgilf",
+    "title": "London to Cape Town flights: compare your options",
+    "subject": "London to Cape Town",
+    "summary": "Plan London to Cape Town flights around the full journey, from London Heathrow access to your arrival transfer. Cape Town combines a city stay with weather-dependent outdoor days.",
+    "path": "/flights/from/london/to/cape-town",
+    "hash": "14bc75fc4390f7ca79ad046ac8167a64266cfe7a2b70d36b467727a28bffec6c",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend CPT Cape Town International"
+  },
+  {
+    "id": "flights-from-manchester-to-paris",
+    "brand": "sthgilf",
+    "title": "Manchester to Paris flights: compare your options",
+    "subject": "Manchester to Paris",
+    "summary": "Plan Manchester to Paris flights around the full journey, from Manchester Airport access to your arrival transfer. For a short Paris break, the arrival airport and transfer can matter as much as the headline fare.",
+    "path": "/flights/from/manchester/to/paris",
+    "hash": "7b18666578eaeaaba9f9436f658d91d2eadfac05247cde5b107cab0e773001cf",
+    "keywords": "MAN Manchester Airport CDG Paris Charles de Gaulle ORY Paris Orly BVA Paris Beauvais"
+  },
+  {
+    "id": "flights-from-manchester-to-dubai",
+    "brand": "sthgilf",
+    "title": "Manchester to Dubai flights: compare your options",
+    "subject": "Manchester to Dubai",
+    "summary": "Plan Manchester to Dubai flights around the full journey, from Manchester Airport access to your arrival transfer. Dubai flight planning starts with the right airport and arrival time.",
+    "path": "/flights/from/manchester/to/dubai",
+    "hash": "3755ffeb16bd967be19375a4f8f5d179a92a886d479b4a79e6d72e42eab5ca50",
+    "keywords": "MAN Manchester Airport DXB Dubai International DWC Al Maktoum International"
+  },
+  {
+    "id": "flights-from-manchester-to-tokyo",
+    "brand": "sthgilf",
+    "title": "Manchester to Tokyo flights: compare your options",
+    "subject": "Manchester to Tokyo",
+    "summary": "Plan Manchester to Tokyo flights around the full journey, from Manchester Airport access to your arrival transfer. Tokyo is easier to plan when you compare Haneda and Narita alongside the flight itself.",
+    "path": "/flights/from/manchester/to/tokyo",
+    "hash": "c893c594bb105e186a13585f8abb9ae6bbc4e5340b1c6f1eca85b13a892f4759",
+    "keywords": "MAN Manchester Airport HND Tokyo Haneda NRT Tokyo Narita"
+  },
+  {
+    "id": "flights-from-manchester-to-singapore",
+    "brand": "sthgilf",
+    "title": "Manchester to Singapore flights: compare your options",
+    "subject": "Manchester to Singapore",
+    "summary": "Plan Manchester to Singapore flights around the full journey, from Manchester Airport access to your arrival transfer. Singapore works as a destination or a planned stopover.",
+    "path": "/flights/from/manchester/to/singapore",
+    "hash": "af60cfd3eab849c7d8e3427b3ba96e2d3982030153e67f8dc0046ba6e9a7f77f",
+    "keywords": "MAN Manchester Airport SIN Singapore Changi"
+  },
+  {
+    "id": "flights-from-manchester-to-seoul",
+    "brand": "sthgilf",
+    "title": "Manchester to Seoul flights: compare your options",
+    "subject": "Manchester to Seoul",
+    "summary": "Plan Manchester to Seoul flights around the full journey, from Manchester Airport access to your arrival transfer. Seoul flight choices should account for the arrival airport and an overnight journey.",
+    "path": "/flights/from/manchester/to/seoul",
+    "hash": "085f612ee7c801e5b5db91c074504092e03ee1ef86c5db0231ca19d96fb0b6a7",
+    "keywords": "MAN Manchester Airport ICN Seoul Incheon GMP Seoul Gimpo"
+  },
+  {
+    "id": "flights-from-manchester-to-sydney",
+    "brand": "sthgilf",
+    "title": "Manchester to Sydney flights: compare your options",
+    "subject": "Manchester to Sydney",
+    "summary": "Plan Manchester to Sydney flights around the full journey, from Manchester Airport access to your arrival transfer. A Sydney trip is shaped by the long journey and the date you arrive.",
+    "path": "/flights/from/manchester/to/sydney",
+    "hash": "6ef5c36014a5701aac903b41c6a1fb8e85ae1be12e425aa06bb16b02ece730e5",
+    "keywords": "MAN Manchester Airport SYD Sydney Kingsford Smith"
+  },
+  {
+    "id": "flights-from-manchester-to-bali",
+    "brand": "sthgilf",
+    "title": "Manchester to Bali (Denpasar) flights: compare your options",
+    "subject": "Manchester to Bali (Denpasar)",
+    "summary": "Plan Manchester to Bali (Denpasar) flights around the full journey, from Manchester Airport access to your arrival transfer. For Bali, compare the flight with the journey to your chosen base.",
+    "path": "/flights/from/manchester/to/bali",
+    "hash": "04cc8131d5580a0fcb175a6bcd9ebe170f10307127afb4a7a45f88579e28b746",
+    "keywords": "MAN Manchester Airport DPS Bali Ngurah Rai"
+  },
+  {
+    "id": "flights-from-manchester-to-cape-town",
+    "brand": "sthgilf",
+    "title": "Manchester to Cape Town flights: compare your options",
+    "subject": "Manchester to Cape Town",
+    "summary": "Plan Manchester to Cape Town flights around the full journey, from Manchester Airport access to your arrival transfer. Cape Town combines a city stay with weather-dependent outdoor days.",
+    "path": "/flights/from/manchester/to/cape-town",
+    "hash": "0d98a6826e27234cf3d4c8c101a8b69364a8c54d3611a4e077be0706ea568ecf",
+    "keywords": "MAN Manchester Airport CPT Cape Town International"
+  },
+  {
+    "id": "flights-from-birmingham-to-amsterdam",
+    "brand": "sthgilf",
+    "title": "Birmingham to Amsterdam flights: compare your options",
+    "subject": "Birmingham to Amsterdam",
+    "summary": "Plan Birmingham to Amsterdam flights around the full journey, from Birmingham Airport access to your arrival transfer. Amsterdam is a compact city-break choice where airport access is relatively straightforward.",
+    "path": "/flights/from/birmingham/to/amsterdam",
+    "hash": "90f29ad9699b6acad9c6c8e583fb6e157240ded4e70ed05f8191942330e07fb9",
+    "keywords": "BHX Birmingham Airport AMS Amsterdam Schiphol"
+  },
+  {
+    "id": "flights-from-birmingham-to-dubai",
+    "brand": "sthgilf",
+    "title": "Birmingham to Dubai flights: compare your options",
+    "subject": "Birmingham to Dubai",
+    "summary": "Plan Birmingham to Dubai flights around the full journey, from Birmingham Airport access to your arrival transfer. Dubai flight planning starts with the right airport and arrival time.",
+    "path": "/flights/from/birmingham/to/dubai",
+    "hash": "cf4eb21a18172028c1b1dd9d225babaff8619438d2767b8cc02c975e2ad91cc4",
+    "keywords": "BHX Birmingham Airport DXB Dubai International DWC Al Maktoum International"
+  },
+  {
+    "id": "flights-from-birmingham-to-tokyo",
+    "brand": "sthgilf",
+    "title": "Birmingham to Tokyo flights: compare your options",
+    "subject": "Birmingham to Tokyo",
+    "summary": "Plan Birmingham to Tokyo flights around the full journey, from Birmingham Airport access to your arrival transfer. Tokyo is easier to plan when you compare Haneda and Narita alongside the flight itself.",
+    "path": "/flights/from/birmingham/to/tokyo",
+    "hash": "ee482b6980153aeffe6cafaeb8ce9c7784e4b31387c4713e5901f1625c01743c",
+    "keywords": "BHX Birmingham Airport HND Tokyo Haneda NRT Tokyo Narita"
+  },
+  {
+    "id": "flights-from-birmingham-to-singapore",
+    "brand": "sthgilf",
+    "title": "Birmingham to Singapore flights: compare your options",
+    "subject": "Birmingham to Singapore",
+    "summary": "Plan Birmingham to Singapore flights around the full journey, from Birmingham Airport access to your arrival transfer. Singapore works as a destination or a planned stopover.",
+    "path": "/flights/from/birmingham/to/singapore",
+    "hash": "a31c2c266f939ae513560254fa666aa3a2110f2468959aa89d158aa5b36f0424",
+    "keywords": "BHX Birmingham Airport SIN Singapore Changi"
+  },
+  {
+    "id": "flights-from-birmingham-to-seoul",
+    "brand": "sthgilf",
+    "title": "Birmingham to Seoul flights: compare your options",
+    "subject": "Birmingham to Seoul",
+    "summary": "Plan Birmingham to Seoul flights around the full journey, from Birmingham Airport access to your arrival transfer. Seoul flight choices should account for the arrival airport and an overnight journey.",
+    "path": "/flights/from/birmingham/to/seoul",
+    "hash": "78fccc3f9135f773dd91ee4a662bbdf963108ec1276a4148aaa09cdac74b5833",
+    "keywords": "BHX Birmingham Airport ICN Seoul Incheon GMP Seoul Gimpo"
+  },
+  {
+    "id": "flights-from-birmingham-to-sydney",
+    "brand": "sthgilf",
+    "title": "Birmingham to Sydney flights: compare your options",
+    "subject": "Birmingham to Sydney",
+    "summary": "Plan Birmingham to Sydney flights around the full journey, from Birmingham Airport access to your arrival transfer. A Sydney trip is shaped by the long journey and the date you arrive.",
+    "path": "/flights/from/birmingham/to/sydney",
+    "hash": "6d418f1794d103de5cdd8e2a6c3db24b96c9a7f3750a24a0491b5777d52cc738",
+    "keywords": "BHX Birmingham Airport SYD Sydney Kingsford Smith"
+  },
+  {
+    "id": "flights-from-birmingham-to-bali",
+    "brand": "sthgilf",
+    "title": "Birmingham to Bali (Denpasar) flights: compare your options",
+    "subject": "Birmingham to Bali (Denpasar)",
+    "summary": "Plan Birmingham to Bali (Denpasar) flights around the full journey, from Birmingham Airport access to your arrival transfer. For Bali, compare the flight with the journey to your chosen base.",
+    "path": "/flights/from/birmingham/to/bali",
+    "hash": "08c5e3683007711d25ac53b5d1b47f8a6118063ec49f6a8b3f85cc86a521c543",
+    "keywords": "BHX Birmingham Airport DPS Bali Ngurah Rai"
+  },
+  {
+    "id": "flights-from-birmingham-to-cape-town",
+    "brand": "sthgilf",
+    "title": "Birmingham to Cape Town flights: compare your options",
+    "subject": "Birmingham to Cape Town",
+    "summary": "Plan Birmingham to Cape Town flights around the full journey, from Birmingham Airport access to your arrival transfer. Cape Town combines a city stay with weather-dependent outdoor days.",
+    "path": "/flights/from/birmingham/to/cape-town",
+    "hash": "6025fb0c70445503868a54bb819f73585248038cf6060475f8c48152e242695e",
+    "keywords": "BHX Birmingham Airport CPT Cape Town International"
+  },
+  {
+    "id": "flights-from-edinburgh-to-paris",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Paris flights: compare your options",
+    "subject": "Edinburgh to Paris",
+    "summary": "Plan Edinburgh to Paris flights around the full journey, from Edinburgh Airport access to your arrival transfer. For a short Paris break, the arrival airport and transfer can matter as much as the headline fare.",
+    "path": "/flights/from/edinburgh/to/paris",
+    "hash": "65510a44a2d4a0e4c9b61a7fb05a6bf28901841852348af8663f9835dbcd727c",
+    "keywords": "EDI Edinburgh Airport CDG Paris Charles de Gaulle ORY Paris Orly BVA Paris Beauvais"
+  },
+  {
+    "id": "flights-from-edinburgh-to-rome",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Rome flights: compare your options",
+    "subject": "Edinburgh to Rome",
+    "summary": "Plan Edinburgh to Rome flights around the full journey, from Edinburgh Airport access to your arrival transfer. Rome rewards a flight that leaves time and energy for walking.",
+    "path": "/flights/from/edinburgh/to/rome",
+    "hash": "e2b5e48cfb73090abb391ca73d05d108746023981b7d394dded61b4c51438638",
+    "keywords": "EDI Edinburgh Airport FCO Rome Fiumicino CIA Rome Ciampino"
+  },
+  {
+    "id": "flights-from-edinburgh-to-barcelona",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Barcelona flights: compare your options",
+    "subject": "Edinburgh to Barcelona",
+    "summary": "Plan Edinburgh to Barcelona flights around the full journey, from Edinburgh Airport access to your arrival transfer. Barcelona combines a city break with time by the sea.",
+    "path": "/flights/from/edinburgh/to/barcelona",
+    "hash": "0cfd714ea40ef6b1061ff81d19dbe28ea59e1e5dfa13a81d9ee3faab65f909ad",
+    "keywords": "EDI Edinburgh Airport BCN Barcelona El Prat GRO Girona Costa Brava REU Reus"
+  },
+  {
+    "id": "flights-from-edinburgh-to-amsterdam",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Amsterdam flights: compare your options",
+    "subject": "Edinburgh to Amsterdam",
+    "summary": "Plan Edinburgh to Amsterdam flights around the full journey, from Edinburgh Airport access to your arrival transfer. Amsterdam is a compact city-break choice where airport access is relatively straightforward.",
+    "path": "/flights/from/edinburgh/to/amsterdam",
+    "hash": "6c55f99f2153cca083fc09f2ad0439c50617209570d49d796d3e3c1d8e52c56f",
+    "keywords": "EDI Edinburgh Airport AMS Amsterdam Schiphol"
+  },
+  {
+    "id": "flights-from-edinburgh-to-dubai",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Dubai flights: compare your options",
+    "subject": "Edinburgh to Dubai",
+    "summary": "Plan Edinburgh to Dubai flights around the full journey, from Edinburgh Airport access to your arrival transfer. Dubai flight planning starts with the right airport and arrival time.",
+    "path": "/flights/from/edinburgh/to/dubai",
+    "hash": "2b61597b17579aecd073ca464b8fdb5dd748315124e13feeb49379dbb9496518",
+    "keywords": "EDI Edinburgh Airport DXB Dubai International DWC Al Maktoum International"
+  },
+  {
+    "id": "flights-from-edinburgh-to-tokyo",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Tokyo flights: compare your options",
+    "subject": "Edinburgh to Tokyo",
+    "summary": "Plan Edinburgh to Tokyo flights around the full journey, from Edinburgh Airport access to your arrival transfer. Tokyo is easier to plan when you compare Haneda and Narita alongside the flight itself.",
+    "path": "/flights/from/edinburgh/to/tokyo",
+    "hash": "81ce80f88baed0c730376f0da598bc9b10e31dc092d96ca5b8eca94055dc36e6",
+    "keywords": "EDI Edinburgh Airport HND Tokyo Haneda NRT Tokyo Narita"
+  },
+  {
+    "id": "flights-from-edinburgh-to-singapore",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Singapore flights: compare your options",
+    "subject": "Edinburgh to Singapore",
+    "summary": "Plan Edinburgh to Singapore flights around the full journey, from Edinburgh Airport access to your arrival transfer. Singapore works as a destination or a planned stopover.",
+    "path": "/flights/from/edinburgh/to/singapore",
+    "hash": "e4a4a69509b241a909160c54dfe12a50b07db6c50436eb9be72b51b99255a157",
+    "keywords": "EDI Edinburgh Airport SIN Singapore Changi"
+  },
+  {
+    "id": "flights-from-edinburgh-to-sydney",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Sydney flights: compare your options",
+    "subject": "Edinburgh to Sydney",
+    "summary": "Plan Edinburgh to Sydney flights around the full journey, from Edinburgh Airport access to your arrival transfer. A Sydney trip is shaped by the long journey and the date you arrive.",
+    "path": "/flights/from/edinburgh/to/sydney",
+    "hash": "bc06000bb6b6fa7a655882a1c007a5ee1644839c054b99ae685006810205e369",
+    "keywords": "EDI Edinburgh Airport SYD Sydney Kingsford Smith"
+  },
+  {
+    "id": "flights-from-edinburgh-to-bali",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Bali (Denpasar) flights: compare your options",
+    "subject": "Edinburgh to Bali (Denpasar)",
+    "summary": "Plan Edinburgh to Bali (Denpasar) flights around the full journey, from Edinburgh Airport access to your arrival transfer. For Bali, compare the flight with the journey to your chosen base.",
+    "path": "/flights/from/edinburgh/to/bali",
+    "hash": "8b95d03021b598daa971e4ed5d72ff306dc2f533818352fb41df87ab4b72dda7",
+    "keywords": "EDI Edinburgh Airport DPS Bali Ngurah Rai"
+  },
+  {
+    "id": "flights-from-edinburgh-to-cape-town",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Cape Town flights: compare your options",
+    "subject": "Edinburgh to Cape Town",
+    "summary": "Plan Edinburgh to Cape Town flights around the full journey, from Edinburgh Airport access to your arrival transfer. Cape Town combines a city stay with weather-dependent outdoor days.",
+    "path": "/flights/from/edinburgh/to/cape-town",
+    "hash": "46a76a191bf7f56468b11f9e58a44fb46d915e59f305a2bddc1824466233aca7",
+    "keywords": "EDI Edinburgh Airport CPT Cape Town International"
+  },
+  {
+    "id": "flights-from-london-to-lagos",
+    "brand": "sthgilf",
+    "title": "London to Lagos flights: compare your options",
+    "subject": "London to Lagos",
+    "summary": "Compare flights from London to Lagos (LOS). The lowest fare we observed leaves LGW via CDG. Decide whether you need to reach the mainland or Lagos Island before picking an arrival time.",
+    "path": "/flights/from/london/to/lagos",
+    "hash": "4aea6bb7f20384914bba7526d7ad6432c2a8155826fb70dcaf8e3a9130712035",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend LOS Murtala Muhammed International Airport"
+  },
+  {
+    "id": "flights-from-london-to-accra",
+    "brand": "sthgilf",
+    "title": "London to Accra flights: compare your options",
+    "subject": "London to Accra",
+    "summary": "Compare flights from London to Accra (ACC). The lowest fare we observed leaves LGW via CMN. If Accra is your first stop before the coast or the Ashanti Region, plan the road leg around your arrival time and avoid tight onward commitments.",
+    "path": "/flights/from/london/to/accra",
+    "hash": "ae74d34d093f3b1a9d0e2dae1c6356b5a8caf2e034ff1bf602fd26e6e4df7590",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend ACC Kotoka International Airport"
+  },
+  {
+    "id": "flights-from-london-to-abidjan",
+    "brand": "sthgilf",
+    "title": "London to Abidjan flights: compare your options",
+    "subject": "London to Abidjan",
+    "summary": "Compare flights from London to Abidjan (ABJ). The lowest fare we observed leaves STN via CMN. Abidjan’s lagoon geography makes the neighbourhood of your first stay useful when comparing arrivals.",
+    "path": "/flights/from/london/to/abidjan",
+    "hash": "cc1a33a332f2da184cb750635a24804e99b225d21805773f0cd372e46e81cd12",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend ABJ Félix-Houphouët-Boigny International Airport"
+  },
+  {
+    "id": "flights-from-london-to-dakar",
+    "brand": "sthgilf",
+    "title": "London to Dakar flights: compare your options",
+    "subject": "London to Dakar",
+    "summary": "Compare flights from London to Dakar (DSS). The lowest fare we observed leaves LGW via LIS. Dakar’s passenger gateway is Blaise Diagne in Diass.",
+    "path": "/flights/from/london/to/dakar",
+    "hash": "0a1bf5030988b6b5a01ab8004b6ffab31ceab6cf926dfe766ad5624d35133e90",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend DSS Blaise Diagne International Airport"
+  },
+  {
+    "id": "flights-from-london-to-freetown",
+    "brand": "sthgilf",
+    "title": "London to Freetown flights: compare your options",
+    "subject": "London to Freetown",
+    "summary": "Compare flights from London to Freetown (FNA). The lowest fare we observed leaves LGW via CMN. The airport is in Lungi, across the estuary from central Freetown.",
+    "path": "/flights/from/london/to/freetown",
+    "hash": "04972dac34084f0ad83dba3fd13232f225a2fb08276f2c34559df15934f79ecc",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend FNA Lungi International Airport"
+  },
+  {
+    "id": "flights-from-london-to-port-harcourt",
+    "brand": "sthgilf",
+    "title": "London to Port Harcourt flights: compare your options",
+    "subject": "London to Port Harcourt",
+    "summary": "Compare flights from London to Port Harcourt (PHC). The lowest fare we observed leaves LHR via FRA and ABV. Compare a through itinerary to Port Harcourt with any separate domestic ticket.",
+    "path": "/flights/from/london/to/port-harcourt",
+    "hash": "71fc915def9d36410b45b24049061adab1776d646d1e3f07a7c31b91e61c9cd3",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend PHC Port Harcourt International Airport"
+  },
+  {
+    "id": "flights-from-london-to-sao-tome",
+    "brand": "sthgilf",
+    "title": "London to São Tomé flights: compare your options",
+    "subject": "London to São Tomé",
+    "summary": "Compare flights from London to São Tomé (TMS). The lowest fare we observed leaves LHR via LIS and ACC. If your trip continues to Príncipe, treat that island hop as a separate timing decision and keep room for an overnight stay on São Tomé.",
+    "path": "/flights/from/london/to/sao-tome",
+    "hash": "876e7d3aac1deafdb53c3a876c771143e9b4719d97e7e53744998d9f99660b1b",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend TMS São Tomé International Airport"
+  },
+  {
+    "id": "flights-from-london-to-nairobi",
+    "brand": "sthgilf",
+    "title": "London to Nairobi flights: compare your options",
+    "subject": "London to Nairobi",
+    "summary": "Compare flights from London to Nairobi (NBO). The lowest fare we observed leaves LHR via BAH. Use Nairobi as the start of the trip only after deciding how you will reach the next stop.",
+    "path": "/flights/from/london/to/nairobi",
+    "hash": "87882b05ca445a7d2b73feb056e458f6ae1befffeae4e3d14b7d8fa66df5892b",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend NBO Jomo Kenyatta International Airport WIL Nairobi Wilson Airport"
+  },
+  {
+    "id": "flights-from-london-to-addis-ababa",
+    "brand": "sthgilf",
+    "title": "London to Addis Ababa flights: compare your options",
+    "subject": "London to Addis Ababa",
+    "summary": "Compare flights from London to Addis Ababa (ADD). The lowest fare we observed leaves LGW via SHJ. For a stay in Addis Ababa, compare the arrival time as well as the journey duration.",
+    "path": "/flights/from/london/to/addis-ababa",
+    "hash": "6f95afd832bb1e9e0259888f0dbf47b72adf1c2df36df928f1ec670ff8517ce6",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend ADD Addis Ababa Bole International Airport"
+  },
+  {
+    "id": "flights-from-london-to-dar-es-salaam",
+    "brand": "sthgilf",
+    "title": "London to Dar es Salaam flights: compare your options",
+    "subject": "London to Dar es Salaam",
+    "summary": "Compare flights from London to Dar es Salaam (DAR). The lowest fare we observed leaves LHR via NBO. Compare arrival times if your journey continues by ferry or a domestic flight.",
+    "path": "/flights/from/london/to/dar-es-salaam",
+    "hash": "8bca036474e6380578e4eb6200963a8530ca030417074c0838418da45229d85c",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend DAR Julius Nyerere International Airport"
+  },
+  {
+    "id": "flights-from-london-to-kigali",
+    "brand": "sthgilf",
+    "title": "London to Kigali flights: compare your options",
+    "subject": "London to Kigali",
+    "summary": "Compare flights from London to Kigali (KGL). The lowest fare we observed leaves LHR via BRU. Leave room between the flight into Kigali and any road transfer to the west or north of Rwanda.",
+    "path": "/flights/from/london/to/kigali",
+    "hash": "65e994218e2785ef3641e2c74b0228adc78e4d2e4dbeb7217b083314468f99e7",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend KGL Kigali International Airport"
+  },
+  {
+    "id": "flights-from-london-to-mombasa",
+    "brand": "sthgilf",
+    "title": "London to Mombasa flights: compare your options",
+    "subject": "London to Mombasa",
+    "summary": "Compare flights from London to Mombasa (MBA). The lowest fare we observed leaves LHR via AUH and ADD. Choose Mombasa if it fits the coast you plan to visit, then plan the road transfer separately.",
+    "path": "/flights/from/london/to/mombasa",
+    "hash": "62593c48794bd58d4b821920e502a801cfe8e81639c3388e4d4bacd7c36ff26d",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend MBA Moi International Airport"
+  },
+  {
+    "id": "flights-from-london-to-harare",
+    "brand": "sthgilf",
+    "title": "London to Harare flights: compare your options",
+    "subject": "London to Harare",
+    "summary": "Compare flights from London to Harare (HRE). The lowest fare we observed leaves LGW via DOH and LUN. If your trip continues by road, compare flights that land in daylight with evening arrivals.",
+    "path": "/flights/from/london/to/harare",
+    "hash": "82cccf8ffae9d6cc49863349eaaf28c917fe4f5481461b1f26d6deb09fafda6e",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend HRE Robert Gabriel Mugabe International Airport"
+  },
+  {
+    "id": "flights-from-london-to-victoria-falls",
+    "brand": "sthgilf",
+    "title": "London to Victoria Falls flights: compare your options",
+    "subject": "London to Victoria Falls",
+    "summary": "Compare flights from London to Victoria Falls (VFA). The lowest fare we observed leaves LGW via ADD. Pick your arrival airport according to which side of the Zambezi you intend to stay on.",
+    "path": "/flights/from/london/to/victoria-falls",
+    "hash": "2ef68199a651ec81d9ced0fc856678f131e65b7cc02f74abb0b90e750858af91",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend VFA Victoria Falls International Airport"
+  },
+  {
+    "id": "flights-from-london-to-lusaka",
+    "brand": "sthgilf",
+    "title": "London to Lusaka flights: compare your options",
+    "subject": "London to Lusaka",
+    "summary": "Compare flights from London to Lusaka (LUN). The lowest fare we observed leaves LGW via DOH. If Lusaka is your gateway to a park or the Copperbelt, check whether an onward flight or road transfer is possible on the day you arrive.",
+    "path": "/flights/from/london/to/lusaka",
+    "hash": "5f252a7973b54af150cfe75a554a857c8f5e98507dd983c87ff088d4f4b5195e",
+    "keywords": "LHR London Heathrow LGW London Gatwick STN London Stansted LTN London Luton LCY London City SEN London Southend LUN Kenneth Kaunda International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-lagos",
+    "brand": "sthgilf",
+    "title": "Manchester to Lagos flights: compare your options",
+    "subject": "Manchester to Lagos",
+    "summary": "Compare flights from Manchester to Lagos (LOS). The lowest fare we observed leaves MAN via AMS. Decide whether you need to reach the mainland or Lagos Island before picking an arrival time.",
+    "path": "/flights/from/manchester/to/lagos",
+    "hash": "d26e4ebb8bc71303cdf2fa7535eea4d6206fe1ce4e7c016035b4cc18bc96eba8",
+    "keywords": "MAN Manchester Airport LOS Murtala Muhammed International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-accra",
+    "brand": "sthgilf",
+    "title": "Manchester to Accra flights: compare your options",
+    "subject": "Manchester to Accra",
+    "summary": "Compare flights from Manchester to Accra (ACC). The lowest fare we observed leaves MAN via CMN. If Accra is your first stop before the coast or the Ashanti Region, plan the road leg around your arrival time and avoid tight onward commitments.",
+    "path": "/flights/from/manchester/to/accra",
+    "hash": "27def9954403d4cf85b10226184ebcc2af87b742c3ea0675c60807aab3c1cdb8",
+    "keywords": "MAN Manchester Airport ACC Kotoka International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-abidjan",
+    "brand": "sthgilf",
+    "title": "Manchester to Abidjan flights: compare your options",
+    "subject": "Manchester to Abidjan",
+    "summary": "Compare flights from Manchester to Abidjan (ABJ). The lowest fare we observed leaves MAN via BRU and OUA. Abidjan’s lagoon geography makes the neighbourhood of your first stay useful when comparing arrivals.",
+    "path": "/flights/from/manchester/to/abidjan",
+    "hash": "ba626445149e876ef609bacc25a51836c2b0d282a8c72c2992a69287f2775747",
+    "keywords": "MAN Manchester Airport ABJ Félix-Houphouët-Boigny International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-dakar",
+    "brand": "sthgilf",
+    "title": "Manchester to Dakar flights: compare your options",
+    "subject": "Manchester to Dakar",
+    "summary": "Compare flights from Manchester to Dakar (DSS). The lowest fare we observed leaves MAN via LIS. Dakar’s passenger gateway is Blaise Diagne in Diass.",
+    "path": "/flights/from/manchester/to/dakar",
+    "hash": "f4eea18b15892ddb10b296e774073a85070f981e0c2a6de1c68badf4f2657a09",
+    "keywords": "MAN Manchester Airport DSS Blaise Diagne International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-freetown",
+    "brand": "sthgilf",
+    "title": "Manchester to Freetown flights: compare your options",
+    "subject": "Manchester to Freetown",
+    "summary": "Compare flights from Manchester to Freetown (FNA). The lowest fare we observed leaves MAN via BRU. The airport is in Lungi, across the estuary from central Freetown.",
+    "path": "/flights/from/manchester/to/freetown",
+    "hash": "098670b51bd5b8d64de3d4f437342c24c91c209e5f886596f4946e033951e2c7",
+    "keywords": "MAN Manchester Airport FNA Lungi International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-port-harcourt",
+    "brand": "sthgilf",
+    "title": "Manchester to Port Harcourt flights: compare your options",
+    "subject": "Manchester to Port Harcourt",
+    "summary": "Compare flights from Manchester to Port Harcourt (PHC). The lowest fare we observed leaves MAN via DOH and ABV. Compare a through itinerary to Port Harcourt with any separate domestic ticket.",
+    "path": "/flights/from/manchester/to/port-harcourt",
+    "hash": "42319364fd9ede2a0dbd0445c02ef4b35c6f7639d331337af10502c53790fada",
+    "keywords": "MAN Manchester Airport PHC Port Harcourt International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-sao-tome",
+    "brand": "sthgilf",
+    "title": "Manchester to São Tomé flights: compare your options",
+    "subject": "Manchester to São Tomé",
+    "summary": "Compare flights from Manchester to São Tomé (TMS). If your trip continues to Príncipe, treat that island hop as a separate timing decision and keep room for an overnight stay on São Tomé.",
+    "path": "/flights/from/manchester/to/sao-tome",
+    "hash": "e51d723dac2622842b931ff289e0903cc07c01a3d9ce292ad6c2f2dd9ecf5a07",
+    "keywords": "MAN Manchester Airport TMS São Tomé International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-nairobi",
+    "brand": "sthgilf",
+    "title": "Manchester to Nairobi flights: compare your options",
+    "subject": "Manchester to Nairobi",
+    "summary": "Compare flights from Manchester to Nairobi (NBO). The lowest fare we observed leaves MAN via BAH. Use Nairobi as the start of the trip only after deciding how you will reach the next stop.",
+    "path": "/flights/from/manchester/to/nairobi",
+    "hash": "1c5a6c6dd90918a20484eb35b210c5e056182be19999684549a9cd95aede68e8",
+    "keywords": "MAN Manchester Airport NBO Jomo Kenyatta International Airport WIL Nairobi Wilson Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-addis-ababa",
+    "brand": "sthgilf",
+    "title": "Manchester to Addis Ababa flights: compare your options",
+    "subject": "Manchester to Addis Ababa",
+    "summary": "Compare flights from Manchester to Addis Ababa (ADD). The lowest fare we observed leaves MAN via AUH. For a stay in Addis Ababa, compare the arrival time as well as the journey duration.",
+    "path": "/flights/from/manchester/to/addis-ababa",
+    "hash": "d01dc66e2515ae5c442b2c97e44a39a28320ad83536f2d0dca4deb149feff664",
+    "keywords": "MAN Manchester Airport ADD Addis Ababa Bole International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-dar-es-salaam",
+    "brand": "sthgilf",
+    "title": "Manchester to Dar es Salaam flights: compare your options",
+    "subject": "Manchester to Dar es Salaam",
+    "summary": "Compare flights from Manchester to Dar es Salaam (DAR). The lowest fare we observed leaves MAN via DOH. Compare arrival times if your journey continues by ferry or a domestic flight.",
+    "path": "/flights/from/manchester/to/dar-es-salaam",
+    "hash": "df4d72fbe01c18ba79a9ab8d6e21ba7c0544aa4b4088daac654e9da28a8235b5",
+    "keywords": "MAN Manchester Airport DAR Julius Nyerere International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-kigali",
+    "brand": "sthgilf",
+    "title": "Manchester to Kigali flights: compare your options",
+    "subject": "Manchester to Kigali",
+    "summary": "Compare flights from Manchester to Kigali (KGL). The lowest fare we observed leaves MAN via IST. Leave room between the flight into Kigali and any road transfer to the west or north of Rwanda.",
+    "path": "/flights/from/manchester/to/kigali",
+    "hash": "5b3d59a3f110deca14fd1ebedc557e5c0238f1367879837ea5bd3c5097f5ae98",
+    "keywords": "MAN Manchester Airport KGL Kigali International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-mombasa",
+    "brand": "sthgilf",
+    "title": "Manchester to Mombasa flights: compare your options",
+    "subject": "Manchester to Mombasa",
+    "summary": "Compare flights from Manchester to Mombasa (MBA). The lowest fare we observed leaves MAN via AUH and ADD. Choose Mombasa if it fits the coast you plan to visit, then plan the road transfer separately.",
+    "path": "/flights/from/manchester/to/mombasa",
+    "hash": "184603bc99d65ef9a66c44cbd3e7a1eaaaeabe8c3da70bd21ec97e584333fea4",
+    "keywords": "MAN Manchester Airport MBA Moi International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-harare",
+    "brand": "sthgilf",
+    "title": "Manchester to Harare flights: compare your options",
+    "subject": "Manchester to Harare",
+    "summary": "Compare flights from Manchester to Harare (HRE). The lowest fare we observed leaves MAN via DOH and LUN. If your trip continues by road, compare flights that land in daylight with evening arrivals.",
+    "path": "/flights/from/manchester/to/harare",
+    "hash": "6b24a61ac5c9c1d82fff3ae7ddbafb19dbd10b831e66e04c3fc4f6932d4e4e62",
+    "keywords": "MAN Manchester Airport HRE Robert Gabriel Mugabe International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-victoria-falls",
+    "brand": "sthgilf",
+    "title": "Manchester to Victoria Falls flights: compare your options",
+    "subject": "Manchester to Victoria Falls",
+    "summary": "Compare flights from Manchester to Victoria Falls (VFA). The lowest fare we observed leaves MAN via AUH and ADD. Pick your arrival airport according to which side of the Zambezi you intend to stay on.",
+    "path": "/flights/from/manchester/to/victoria-falls",
+    "hash": "ae1fac68d59b684bd624ece8511ad3ff88c00a2deb5f4881b6b5bbe03392f480",
+    "keywords": "MAN Manchester Airport VFA Victoria Falls International Airport"
+  },
+  {
+    "id": "flights-from-manchester-to-lusaka",
+    "brand": "sthgilf",
+    "title": "Manchester to Lusaka flights: compare your options",
+    "subject": "Manchester to Lusaka",
+    "summary": "Compare flights from Manchester to Lusaka (LUN). The lowest fare we observed leaves MAN via MRS and ADD. If Lusaka is your gateway to a park or the Copperbelt, check whether an onward flight or road transfer is possible on the day you arrive.",
+    "path": "/flights/from/manchester/to/lusaka",
+    "hash": "b69c723c0f1be1b08a98080236d05373734064f2a0ac2f81b40ce403bef18423",
+    "keywords": "MAN Manchester Airport LUN Kenneth Kaunda International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-lagos",
+    "brand": "sthgilf",
+    "title": "Birmingham to Lagos flights: compare your options",
+    "subject": "Birmingham to Lagos",
+    "summary": "Compare flights from Birmingham to Lagos (LOS). The lowest fare we observed leaves BHX via AMS. Decide whether you need to reach the mainland or Lagos Island before picking an arrival time.",
+    "path": "/flights/from/birmingham/to/lagos",
+    "hash": "9f68c980d4cdfa490266f5bc65e2862a2880659298ec8f8ce76e756ea2fe34f1",
+    "keywords": "BHX Birmingham Airport LOS Murtala Muhammed International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-accra",
+    "brand": "sthgilf",
+    "title": "Birmingham to Accra flights: compare your options",
+    "subject": "Birmingham to Accra",
+    "summary": "Compare flights from Birmingham to Accra (ACC). The lowest fare we observed leaves BHX via IST. If Accra is your first stop before the coast or the Ashanti Region, plan the road leg around your arrival time and avoid tight onward commitments.",
+    "path": "/flights/from/birmingham/to/accra",
+    "hash": "77f803be79339e41f66b071efb4fbfa2acb74c5e874c6b7a6cdc6c474de9a2cd",
+    "keywords": "BHX Birmingham Airport ACC Kotoka International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-abidjan",
+    "brand": "sthgilf",
+    "title": "Birmingham to Abidjan flights: compare your options",
+    "subject": "Birmingham to Abidjan",
+    "summary": "Compare flights from Birmingham to Abidjan (ABJ). Abidjan’s lagoon geography makes the neighbourhood of your first stay useful when comparing arrivals. Leave enough time to cross town before a meeting or onward trip.",
+    "path": "/flights/from/birmingham/to/abidjan",
+    "hash": "50ac6f89c58ae01c44da827e8b4343e023f5b30949f9b5cbdbfe92898e97b2a5",
+    "keywords": "BHX Birmingham Airport ABJ Félix-Houphouët-Boigny International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-dakar",
+    "brand": "sthgilf",
+    "title": "Birmingham to Dakar flights: compare your options",
+    "subject": "Birmingham to Dakar",
+    "summary": "Compare flights from Birmingham to Dakar (DSS). Dakar’s passenger gateway is Blaise Diagne in Diass. Set your arrival time around the drive to the peninsula or to the Petite Côte, depending on where the trip starts.",
+    "path": "/flights/from/birmingham/to/dakar",
+    "hash": "3aff11e9e7d02aab9d6a22d95a3182ec6eb0eff0e94fb6ee1edb3a5e7a40c91b",
+    "keywords": "BHX Birmingham Airport DSS Blaise Diagne International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-freetown",
+    "brand": "sthgilf",
+    "title": "Birmingham to Freetown flights: compare your options",
+    "subject": "Birmingham to Freetown",
+    "summary": "Compare flights from Birmingham to Freetown (FNA). The airport is in Lungi, across the estuary from central Freetown. Before choosing a flight, check how the arrival time fits your onward crossing.",
+    "path": "/flights/from/birmingham/to/freetown",
+    "hash": "8dfc6df7c63a5c25b631c5a24fd49157fac30d845c4eb70143d40b5c91140670",
+    "keywords": "BHX Birmingham Airport FNA Lungi International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-port-harcourt",
+    "brand": "sthgilf",
+    "title": "Birmingham to Port Harcourt flights: compare your options",
+    "subject": "Birmingham to Port Harcourt",
+    "summary": "Compare flights from Birmingham to Port Harcourt (PHC). Compare a through itinerary to Port Harcourt with any separate domestic ticket. The latter may introduce a bag recheck and an unprotected connection.",
+    "path": "/flights/from/birmingham/to/port-harcourt",
+    "hash": "f935131e9f3f233ea4a48197c84d9689a2f19eb6f48eb000358a0a4e143550b6",
+    "keywords": "BHX Birmingham Airport PHC Port Harcourt International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-sao-tome",
+    "brand": "sthgilf",
+    "title": "Birmingham to São Tomé flights: compare your options",
+    "subject": "Birmingham to São Tomé",
+    "summary": "Compare flights from Birmingham to São Tomé (TMS). If your trip continues to Príncipe, treat that island hop as a separate timing decision and keep room for an overnight stay on São Tomé.",
+    "path": "/flights/from/birmingham/to/sao-tome",
+    "hash": "e349ca613655287c5fad10e1ec4e41d403948b9a52f9cb542aa8e50fdfa11169",
+    "keywords": "BHX Birmingham Airport TMS São Tomé International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-nairobi",
+    "brand": "sthgilf",
+    "title": "Birmingham to Nairobi flights: compare your options",
+    "subject": "Birmingham to Nairobi",
+    "summary": "Compare flights from Birmingham to Nairobi (NBO). The lowest fare we observed leaves BHX via DOH. Use Nairobi as the start of the trip only after deciding how you will reach the next stop.",
+    "path": "/flights/from/birmingham/to/nairobi",
+    "hash": "8c8fe9a52897d74b209a1a30bf9dcc3c3c801d8fde50238f5492206b489bcafb",
+    "keywords": "BHX Birmingham Airport NBO Jomo Kenyatta International Airport WIL Nairobi Wilson Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-addis-ababa",
+    "brand": "sthgilf",
+    "title": "Birmingham to Addis Ababa flights: compare your options",
+    "subject": "Birmingham to Addis Ababa",
+    "summary": "Compare flights from Birmingham to Addis Ababa (ADD). The lowest fare we observed leaves BHX via DXB. For a stay in Addis Ababa, compare the arrival time as well as the journey duration.",
+    "path": "/flights/from/birmingham/to/addis-ababa",
+    "hash": "fbe9c324448ff5f707ed43f6292b9799b9dc085bd6e5190fb751383b497a72bf",
+    "keywords": "BHX Birmingham Airport ADD Addis Ababa Bole International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-dar-es-salaam",
+    "brand": "sthgilf",
+    "title": "Birmingham to Dar es Salaam flights: compare your options",
+    "subject": "Birmingham to Dar es Salaam",
+    "summary": "Compare flights from Birmingham to Dar es Salaam (DAR). The lowest fare we observed leaves BHX via DOH. Compare arrival times if your journey continues by ferry or a domestic flight.",
+    "path": "/flights/from/birmingham/to/dar-es-salaam",
+    "hash": "b33bc59d81f609d0f62a76642961ce0f91c4010677e0fdde6292e942642199e1",
+    "keywords": "BHX Birmingham Airport DAR Julius Nyerere International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-kigali",
+    "brand": "sthgilf",
+    "title": "Birmingham to Kigali flights: compare your options",
+    "subject": "Birmingham to Kigali",
+    "summary": "Compare flights from Birmingham to Kigali (KGL). Leave room between the flight into Kigali and any road transfer to the west or north of Rwanda. An arrival with daylight to spare may suit a first visit.",
+    "path": "/flights/from/birmingham/to/kigali",
+    "hash": "5a1918c5ae6426a12697c47de4ac790ad8a7b8b6dc863c812426f91842d2f56b",
+    "keywords": "BHX Birmingham Airport KGL Kigali International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-mombasa",
+    "brand": "sthgilf",
+    "title": "Birmingham to Mombasa flights: compare your options",
+    "subject": "Birmingham to Mombasa",
+    "summary": "Compare flights from Birmingham to Mombasa (MBA). The lowest fare we observed leaves BHX via DOH and NBO. Choose Mombasa if it fits the coast you plan to visit, then plan the road transfer separately.",
+    "path": "/flights/from/birmingham/to/mombasa",
+    "hash": "c8acb3ed5757e6c0ec69f5971daf94a113539addb9d1a9ab248a9277b420c592",
+    "keywords": "BHX Birmingham Airport MBA Moi International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-harare",
+    "brand": "sthgilf",
+    "title": "Birmingham to Harare flights: compare your options",
+    "subject": "Birmingham to Harare",
+    "summary": "Compare flights from Birmingham to Harare (HRE). The lowest fare we observed leaves BHX via DOH and LUN. If your trip continues by road, compare flights that land in daylight with evening arrivals.",
+    "path": "/flights/from/birmingham/to/harare",
+    "hash": "82030900d36f931acafc072aa139f19cf1eb35dd2dd5bfdd30e24a7f1fc794e7",
+    "keywords": "BHX Birmingham Airport HRE Robert Gabriel Mugabe International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-victoria-falls",
+    "brand": "sthgilf",
+    "title": "Birmingham to Victoria Falls flights: compare your options",
+    "subject": "Birmingham to Victoria Falls",
+    "summary": "Compare flights from Birmingham to Victoria Falls (VFA). Pick your arrival airport according to which side of the Zambezi you intend to stay on. Flight savings can disappear if they require an extra border transfer.",
+    "path": "/flights/from/birmingham/to/victoria-falls",
+    "hash": "e7ab1402fbaf3a7138f551b2b91b92a96b15de35f3030449c694e46207a02305",
+    "keywords": "BHX Birmingham Airport VFA Victoria Falls International Airport"
+  },
+  {
+    "id": "flights-from-birmingham-to-lusaka",
+    "brand": "sthgilf",
+    "title": "Birmingham to Lusaka flights: compare your options",
+    "subject": "Birmingham to Lusaka",
+    "summary": "Compare flights from Birmingham to Lusaka (LUN). If Lusaka is your gateway to a park or the Copperbelt, check whether an onward flight or road transfer is possible on the day you arrive.",
+    "path": "/flights/from/birmingham/to/lusaka",
+    "hash": "c78f0be6907cd77630297c4c1a79342a2102f16deff2f53b2ed56748acd400fb",
+    "keywords": "BHX Birmingham Airport LUN Kenneth Kaunda International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-lagos",
+    "brand": "sthgilf",
+    "title": "Glasgow to Lagos flights: compare your options",
+    "subject": "Glasgow to Lagos",
+    "summary": "Compare flights from Glasgow to Lagos (LOS). The lowest fare we observed leaves GLA via AMS. Decide whether you need to reach the mainland or Lagos Island before picking an arrival time.",
+    "path": "/flights/from/glasgow/to/lagos",
+    "hash": "07fe54cfb81f45e26223a5ad1d9d5ef825cf72f0e29f79c329b907b7230c4608",
+    "keywords": "GLA Glasgow Airport LOS Murtala Muhammed International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-accra",
+    "brand": "sthgilf",
+    "title": "Glasgow to Accra flights: compare your options",
+    "subject": "Glasgow to Accra",
+    "summary": "Compare flights from Glasgow to Accra (ACC). If Accra is your first stop before the coast or the Ashanti Region, plan the road leg around your arrival time and avoid tight onward commitments.",
+    "path": "/flights/from/glasgow/to/accra",
+    "hash": "41665ebacb6781f7e5cf2f33e091c2e8dc69a4d0f4f8793d20cab4aaf3c7172c",
+    "keywords": "GLA Glasgow Airport ACC Kotoka International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-abidjan",
+    "brand": "sthgilf",
+    "title": "Glasgow to Abidjan flights: compare your options",
+    "subject": "Glasgow to Abidjan",
+    "summary": "Compare flights from Glasgow to Abidjan (ABJ). Abidjan’s lagoon geography makes the neighbourhood of your first stay useful when comparing arrivals. Leave enough time to cross town before a meeting or onward trip.",
+    "path": "/flights/from/glasgow/to/abidjan",
+    "hash": "839c3ebb2a90162895725ba44d8fa2e34e4abecb3522471ef8c86d1ece293886",
+    "keywords": "GLA Glasgow Airport ABJ Félix-Houphouët-Boigny International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-dakar",
+    "brand": "sthgilf",
+    "title": "Glasgow to Dakar flights: compare your options",
+    "subject": "Glasgow to Dakar",
+    "summary": "Compare flights from Glasgow to Dakar (DSS). Dakar’s passenger gateway is Blaise Diagne in Diass. Set your arrival time around the drive to the peninsula or to the Petite Côte, depending on where the trip starts.",
+    "path": "/flights/from/glasgow/to/dakar",
+    "hash": "eb26269fe71017d68e65612f2cad55751e1eb308fe9b5b3d2ec3d0867d0c0494",
+    "keywords": "GLA Glasgow Airport DSS Blaise Diagne International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-freetown",
+    "brand": "sthgilf",
+    "title": "Glasgow to Freetown flights: compare your options",
+    "subject": "Glasgow to Freetown",
+    "summary": "Compare flights from Glasgow to Freetown (FNA). The airport is in Lungi, across the estuary from central Freetown. Before choosing a flight, check how the arrival time fits your onward crossing.",
+    "path": "/flights/from/glasgow/to/freetown",
+    "hash": "b356b48e8e17aa8701bb946166799a49b363b32620b4ee79b8cf09e353951f6c",
+    "keywords": "GLA Glasgow Airport FNA Lungi International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-port-harcourt",
+    "brand": "sthgilf",
+    "title": "Glasgow to Port Harcourt flights: compare your options",
+    "subject": "Glasgow to Port Harcourt",
+    "summary": "Compare flights from Glasgow to Port Harcourt (PHC). Compare a through itinerary to Port Harcourt with any separate domestic ticket. The latter may introduce a bag recheck and an unprotected connection.",
+    "path": "/flights/from/glasgow/to/port-harcourt",
+    "hash": "2aac10531333dd0d95701e0230066e942107d7f8da38d667688c60993ec72864",
+    "keywords": "GLA Glasgow Airport PHC Port Harcourt International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-sao-tome",
+    "brand": "sthgilf",
+    "title": "Glasgow to São Tomé flights: compare your options",
+    "subject": "Glasgow to São Tomé",
+    "summary": "Compare flights from Glasgow to São Tomé (TMS). If your trip continues to Príncipe, treat that island hop as a separate timing decision and keep room for an overnight stay on São Tomé.",
+    "path": "/flights/from/glasgow/to/sao-tome",
+    "hash": "1d35e1071025add5f0a2b516e9fa7320b9b4dde6b78468f63bebd8324de42f34",
+    "keywords": "GLA Glasgow Airport TMS São Tomé International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-nairobi",
+    "brand": "sthgilf",
+    "title": "Glasgow to Nairobi flights: compare your options",
+    "subject": "Glasgow to Nairobi",
+    "summary": "Compare flights from Glasgow to Nairobi (NBO). The lowest fare we observed leaves GLA via DXB. Use Nairobi as the start of the trip only after deciding how you will reach the next stop.",
+    "path": "/flights/from/glasgow/to/nairobi",
+    "hash": "d0a09fad7fbab16048e08039666bd9e8525db2d082b2e6ee74f453717bc6a174",
+    "keywords": "GLA Glasgow Airport NBO Jomo Kenyatta International Airport WIL Nairobi Wilson Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-addis-ababa",
+    "brand": "sthgilf",
+    "title": "Glasgow to Addis Ababa flights: compare your options",
+    "subject": "Glasgow to Addis Ababa",
+    "summary": "Compare flights from Glasgow to Addis Ababa (ADD). For a stay in Addis Ababa, compare the arrival time as well as the journey duration. If you also have a domestic flight, check the baggage rules for both sectors.",
+    "path": "/flights/from/glasgow/to/addis-ababa",
+    "hash": "708e7f422322dcd46118370a9850e91472d06ee348160e1205da7474b314d8e2",
+    "keywords": "GLA Glasgow Airport ADD Addis Ababa Bole International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-dar-es-salaam",
+    "brand": "sthgilf",
+    "title": "Glasgow to Dar es Salaam flights: compare your options",
+    "subject": "Glasgow to Dar es Salaam",
+    "summary": "Compare flights from Glasgow to Dar es Salaam (DAR). Compare arrival times if your journey continues by ferry or a domestic flight. Stay overnight in Dar es Salaam if the handover leaves too little time.",
+    "path": "/flights/from/glasgow/to/dar-es-salaam",
+    "hash": "c9207d05878ea96b3dc087d0725d7fa9e820a219ac55176bbc998446f8ad09ba",
+    "keywords": "GLA Glasgow Airport DAR Julius Nyerere International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-kigali",
+    "brand": "sthgilf",
+    "title": "Glasgow to Kigali flights: compare your options",
+    "subject": "Glasgow to Kigali",
+    "summary": "Compare flights from Glasgow to Kigali (KGL). Leave room between the flight into Kigali and any road transfer to the west or north of Rwanda. An arrival with daylight to spare may suit a first visit.",
+    "path": "/flights/from/glasgow/to/kigali",
+    "hash": "a586549869c311c0a4b9b29724572104ae6233dcb2a863f8ec6a3fe3e9d7b932",
+    "keywords": "GLA Glasgow Airport KGL Kigali International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-mombasa",
+    "brand": "sthgilf",
+    "title": "Glasgow to Mombasa flights: compare your options",
+    "subject": "Glasgow to Mombasa",
+    "summary": "Compare flights from Glasgow to Mombasa (MBA). Choose Mombasa if it fits the coast you plan to visit, then plan the road transfer separately. Travel time depends on whether you are going north or south of the city.",
+    "path": "/flights/from/glasgow/to/mombasa",
+    "hash": "a5478308b30b4b9b5dbba18811985e6e2d73664e095a6b1cddaf8ca8f873bea6",
+    "keywords": "GLA Glasgow Airport MBA Moi International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-harare",
+    "brand": "sthgilf",
+    "title": "Glasgow to Harare flights: compare your options",
+    "subject": "Glasgow to Harare",
+    "summary": "Compare flights from Glasgow to Harare (HRE). If your trip continues by road, compare flights that land in daylight with evening arrivals. Build in time for check-in before any separate domestic flight.",
+    "path": "/flights/from/glasgow/to/harare",
+    "hash": "479f43b2204cd27ae74793eb7e6a3ca9adbb16bd2a4dbfde9b64a234e1b21bce",
+    "keywords": "GLA Glasgow Airport HRE Robert Gabriel Mugabe International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-victoria-falls",
+    "brand": "sthgilf",
+    "title": "Glasgow to Victoria Falls flights: compare your options",
+    "subject": "Glasgow to Victoria Falls",
+    "summary": "Compare flights from Glasgow to Victoria Falls (VFA). Pick your arrival airport according to which side of the Zambezi you intend to stay on. Flight savings can disappear if they require an extra border transfer.",
+    "path": "/flights/from/glasgow/to/victoria-falls",
+    "hash": "79aedc2e508e13ae1f250c5531be7e69e6c92528271451051da9eba48c33a9b8",
+    "keywords": "GLA Glasgow Airport VFA Victoria Falls International Airport"
+  },
+  {
+    "id": "flights-from-glasgow-to-lusaka",
+    "brand": "sthgilf",
+    "title": "Glasgow to Lusaka flights: compare your options",
+    "subject": "Glasgow to Lusaka",
+    "summary": "Compare flights from Glasgow to Lusaka (LUN). If Lusaka is your gateway to a park or the Copperbelt, check whether an onward flight or road transfer is possible on the day you arrive.",
+    "path": "/flights/from/glasgow/to/lusaka",
+    "hash": "f11889645d494b23cc95e925ea835868e5841e42a4221bd6f075a69be5acd42c",
+    "keywords": "GLA Glasgow Airport LUN Kenneth Kaunda International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-lagos",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Lagos flights: compare your options",
+    "subject": "Edinburgh to Lagos",
+    "summary": "Compare flights from Edinburgh to Lagos (LOS). The lowest fare we observed leaves EDI via AMS. Decide whether you need to reach the mainland or Lagos Island before picking an arrival time.",
+    "path": "/flights/from/edinburgh/to/lagos",
+    "hash": "b1ca7b9b6afe5e3c8b8adab8ae80e155b1c3bc4f7dd9a5c5f22beb106f7d992b",
+    "keywords": "EDI Edinburgh Airport LOS Murtala Muhammed International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-accra",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Accra flights: compare your options",
+    "subject": "Edinburgh to Accra",
+    "summary": "Compare flights from Edinburgh to Accra (ACC). The lowest fare we observed leaves EDI via IST. If Accra is your first stop before the coast or the Ashanti Region, plan the road leg around your arrival time and avoid tight onward commitments.",
+    "path": "/flights/from/edinburgh/to/accra",
+    "hash": "c0f665e172924d2076ea39de45b2fc60dc3cd0f041fde7a9554352c2c4ab2c1e",
+    "keywords": "EDI Edinburgh Airport ACC Kotoka International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-abidjan",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Abidjan flights: compare your options",
+    "subject": "Edinburgh to Abidjan",
+    "summary": "Compare flights from Edinburgh to Abidjan (ABJ). Abidjan’s lagoon geography makes the neighbourhood of your first stay useful when comparing arrivals. Leave enough time to cross town before a meeting or onward trip.",
+    "path": "/flights/from/edinburgh/to/abidjan",
+    "hash": "53dac8856c2cc48f07fbfe09b66e5566e1f6f19dbbd29844e0baeb340829df95",
+    "keywords": "EDI Edinburgh Airport ABJ Félix-Houphouët-Boigny International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-dakar",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Dakar flights: compare your options",
+    "subject": "Edinburgh to Dakar",
+    "summary": "Compare flights from Edinburgh to Dakar (DSS). Dakar’s passenger gateway is Blaise Diagne in Diass. Set your arrival time around the drive to the peninsula or to the Petite Côte, depending on where the trip starts.",
+    "path": "/flights/from/edinburgh/to/dakar",
+    "hash": "0a27c0581b6ded6cc8068bdebae8b3c4879f691f2c74493689063576a33ff802",
+    "keywords": "EDI Edinburgh Airport DSS Blaise Diagne International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-freetown",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Freetown flights: compare your options",
+    "subject": "Edinburgh to Freetown",
+    "summary": "Compare flights from Edinburgh to Freetown (FNA). The airport is in Lungi, across the estuary from central Freetown. Before choosing a flight, check how the arrival time fits your onward crossing.",
+    "path": "/flights/from/edinburgh/to/freetown",
+    "hash": "59fa45fb9398a062e8e2b59ccc0296e4c22559f5af1e160f3aeeee2dead2011d",
+    "keywords": "EDI Edinburgh Airport FNA Lungi International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-port-harcourt",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Port Harcourt flights: compare your options",
+    "subject": "Edinburgh to Port Harcourt",
+    "summary": "Compare flights from Edinburgh to Port Harcourt (PHC). Compare a through itinerary to Port Harcourt with any separate domestic ticket. The latter may introduce a bag recheck and an unprotected connection.",
+    "path": "/flights/from/edinburgh/to/port-harcourt",
+    "hash": "1d95e981112a56df77a5f3adfaa60f201b9582d73d58483063192000c4d34673",
+    "keywords": "EDI Edinburgh Airport PHC Port Harcourt International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-sao-tome",
+    "brand": "sthgilf",
+    "title": "Edinburgh to São Tomé flights: compare your options",
+    "subject": "Edinburgh to São Tomé",
+    "summary": "Compare flights from Edinburgh to São Tomé (TMS). If your trip continues to Príncipe, treat that island hop as a separate timing decision and keep room for an overnight stay on São Tomé.",
+    "path": "/flights/from/edinburgh/to/sao-tome",
+    "hash": "d1d88f4ecbb037555811f42631696f63c46b4f2af1ecb7f01707b9911893c8f5",
+    "keywords": "EDI Edinburgh Airport TMS São Tomé International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-nairobi",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Nairobi flights: compare your options",
+    "subject": "Edinburgh to Nairobi",
+    "summary": "Compare flights from Edinburgh to Nairobi (NBO). The lowest fare we observed leaves EDI via DOH. Use Nairobi as the start of the trip only after deciding how you will reach the next stop.",
+    "path": "/flights/from/edinburgh/to/nairobi",
+    "hash": "8dbf514b55528bec4ce9b24e0c2fb662f9e9d494f3e1c33dd7ce3235032a635e",
+    "keywords": "EDI Edinburgh Airport NBO Jomo Kenyatta International Airport WIL Nairobi Wilson Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-addis-ababa",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Addis Ababa flights: compare your options",
+    "subject": "Edinburgh to Addis Ababa",
+    "summary": "Compare flights from Edinburgh to Addis Ababa (ADD). For a stay in Addis Ababa, compare the arrival time as well as the journey duration. If you also have a domestic flight, check the baggage rules for both sectors.",
+    "path": "/flights/from/edinburgh/to/addis-ababa",
+    "hash": "3298e136e7b0b0e39520c0b4143c3616507330904e9f85434ed55ff845778cae",
+    "keywords": "EDI Edinburgh Airport ADD Addis Ababa Bole International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-dar-es-salaam",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Dar es Salaam flights: compare your options",
+    "subject": "Edinburgh to Dar es Salaam",
+    "summary": "Compare flights from Edinburgh to Dar es Salaam (DAR). The lowest fare we observed leaves EDI via DXB. Compare arrival times if your journey continues by ferry or a domestic flight.",
+    "path": "/flights/from/edinburgh/to/dar-es-salaam",
+    "hash": "84978c85f0d51fad26c17698f486b5452f0d7f2f7367b5119861f880fb4ea8a3",
+    "keywords": "EDI Edinburgh Airport DAR Julius Nyerere International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-kigali",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Kigali flights: compare your options",
+    "subject": "Edinburgh to Kigali",
+    "summary": "Compare flights from Edinburgh to Kigali (KGL). Leave room between the flight into Kigali and any road transfer to the west or north of Rwanda. An arrival with daylight to spare may suit a first visit.",
+    "path": "/flights/from/edinburgh/to/kigali",
+    "hash": "f9584c412ac25c2d6a6a09011f79c541f35cb0ae1b74093574975f53a867089b",
+    "keywords": "EDI Edinburgh Airport KGL Kigali International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-mombasa",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Mombasa flights: compare your options",
+    "subject": "Edinburgh to Mombasa",
+    "summary": "Compare flights from Edinburgh to Mombasa (MBA). Choose Mombasa if it fits the coast you plan to visit, then plan the road transfer separately. Travel time depends on whether you are going north or south of the city.",
+    "path": "/flights/from/edinburgh/to/mombasa",
+    "hash": "cda58d887669d6334b9156ce4dff91d7ced2d189cb759496543f8cc9a6da8f34",
+    "keywords": "EDI Edinburgh Airport MBA Moi International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-harare",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Harare flights: compare your options",
+    "subject": "Edinburgh to Harare",
+    "summary": "Compare flights from Edinburgh to Harare (HRE). The lowest fare we observed leaves EDI via DOH and LUN. If your trip continues by road, compare flights that land in daylight with evening arrivals.",
+    "path": "/flights/from/edinburgh/to/harare",
+    "hash": "c1300857d3cb3f75e84cd447afd7858aeb7c5a12ee6449f6c4503b222878d5f5",
+    "keywords": "EDI Edinburgh Airport HRE Robert Gabriel Mugabe International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-victoria-falls",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Victoria Falls flights: compare your options",
+    "subject": "Edinburgh to Victoria Falls",
+    "summary": "Compare flights from Edinburgh to Victoria Falls (VFA). Pick your arrival airport according to which side of the Zambezi you intend to stay on. Flight savings can disappear if they require an extra border transfer.",
+    "path": "/flights/from/edinburgh/to/victoria-falls",
+    "hash": "7fc28bd7c76e8efe42aa823fceb94af5acadfeb31d67a725adf708333e3e1adc",
+    "keywords": "EDI Edinburgh Airport VFA Victoria Falls International Airport"
+  },
+  {
+    "id": "flights-from-edinburgh-to-lusaka",
+    "brand": "sthgilf",
+    "title": "Edinburgh to Lusaka flights: compare your options",
+    "subject": "Edinburgh to Lusaka",
+    "summary": "Compare flights from Edinburgh to Lusaka (LUN). If Lusaka is your gateway to a park or the Copperbelt, check whether an onward flight or road transfer is possible on the day you arrive.",
+    "path": "/flights/from/edinburgh/to/lusaka",
+    "hash": "fe56d8a1fa8f43cc917402dce5e5326e7ec2020cba3123171dc63abdc2a2aaf8",
+    "keywords": "EDI Edinburgh Airport LUN Kenneth Kaunda International Airport"
+  },
+  {
+    "id": "flights-to-europe",
+    "brand": "sthgilf",
+    "title": "Flights to Europe from the UK",
+    "subject": "Flights to Europe from the UK",
+    "summary": "Compare flights from the UK to Paris, Rome, Barcelona and Amsterdam. Look at the airport transfer and baggage allowance alongside the fare.",
+    "path": "/flights/to/europe",
+    "hash": "903d810ccf778bfccb6e1d11fc45528f32f214826eee644859733fab0f966904",
+    "keywords": ""
+  },
+  {
+    "id": "flights-to-asia",
+    "brand": "sthgilf",
+    "title": "Flights to Asia from the UK",
+    "subject": "Flights to Asia from the UK",
+    "summary": "Explore UK flight guides for Dubai, East Asia and Southeast Asia. Compare arrival times and onward connections when choosing where to fly.",
+    "path": "/flights/to/asia",
+    "hash": "a44fb72c2d5ab9b6022aaecae351a0a75240f40c49e861fca329e34c4dc1a04d",
+    "keywords": ""
+  },
+  {
+    "id": "flights-to-north-america",
+    "brand": "sthgilf",
+    "title": "Flights to North America from the UK",
+    "subject": "Flights to North America from the UK",
+    "summary": "Start with our New York and Los Angeles flight guides. Compare UK departure airports, arrival airports and onward travel before choosing an itinerary.",
+    "path": "/flights/to/north-america",
+    "hash": "22c35ef2c956122cb37d5e86c2c4612d4f61a3abf61e6c79aa29ea06b0558084",
+    "keywords": ""
+  },
+  {
+    "id": "flights-to-oceania",
+    "brand": "sthgilf",
+    "title": "Flights to Oceania from the UK",
+    "subject": "Flights to Oceania from the UK",
+    "summary": "Start with flights from the UK to Sydney. Compare layovers, local arrival dates and onward flights when planning a trip across Australia or the Pacific.",
+    "path": "/flights/to/oceania",
+    "hash": "f11b8c3858a38b9137682f84798e18b9505a9b490e57f604a7fb5dd92da6550d",
+    "keywords": ""
+  },
+  {
+    "id": "flights-to-africa",
+    "brand": "sthgilf",
+    "title": "Flights to Africa from the UK",
+    "subject": "Flights to Africa from the UK",
+    "summary": "Explore UK flight guides for West, East and Southern Africa, including Accra, Lagos, Nairobi and Cape Town. Compare airports and onward journeys.",
+    "path": "/flights/to/africa",
+    "hash": "ec900b92e1c58a122c7ad84d09709ace86d3037bf2e265ed8fd6536e431aa647",
+    "keywords": ""
+  },
+  {
+    "id": "flights-to-south-america",
+    "brand": "sthgilf",
+    "title": "Flights to South America from the UK",
+    "subject": "Flights to South America from the UK",
+    "summary": "Plan a trip from the UK around your first and last stops. Compare flying into one city and home from another with returning to a single gateway.",
+    "path": "/flights/to/south-america",
+    "hash": "6e5ef3c986959b28e742c53fb0bbd5f134c1288d36628fa56f66b7685732d783",
+    "keywords": ""
+  }
+]
