@@ -16,29 +16,28 @@ export default function Footer({ onStartPlanning }: { onStartPlanning?: () => vo
               A smart trip planner paired with expert travel concierges. Give shape to the trip of your dreams.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="bg-white/10 p-3 rounded-full hover:bg-[var(--coral-glow)] transition-colors"><span className="text-sm font-semibold">IG</span></a>
-              <a href="#" className="bg-white/10 p-3 rounded-full hover:bg-[var(--coral-glow)] transition-colors"><span className="text-sm font-semibold">TW</span></a>
-              <a href="#" className="bg-white/10 p-3 rounded-full hover:bg-[var(--coral-glow)] transition-colors"><span className="text-sm font-semibold">IN</span></a>
+              <Link href="/guides" className="bg-white/10 px-4 py-2 rounded-full hover:bg-[var(--coral-glow)] transition-colors text-sm font-semibold">Guides</Link>
+              <a href="https://www.sthgilf.com" className="bg-white/10 px-4 py-2 rounded-full hover:bg-[var(--coral-glow)] transition-colors text-sm font-semibold">Flights (sthgilf)</a>
             </div>
           </div>
           
           <div>
             <h4 className="font-semibold text-lg mb-6">Company</h4>
             <ul className="space-y-4 text-white/70">
-              <li><a href="#" className="hover:text-white transition-colors">About Us</a></li>
+              <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
               <li>{onStartPlanning ? <button type="button" onClick={onStartPlanning} className="hover:text-white transition-colors">Plan your Trip</button> : <a href="#request-itinerary" className="hover:text-white transition-colors">Plan your Trip</a>}</li>
-              <li><a href="#" className="hover:text-white transition-colors">Contact Us</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Blog</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">FAQ</a></li>
+              <li><Link href="/contact" className="hover:text-white transition-colors">Contact Us</Link></li>
+              <li><Link href="/guides" className="hover:text-white transition-colors">Travel Guides</Link></li>
+              <li><Link href="/#faq-section" className="hover:text-white transition-colors">FAQ</Link></li>
             </ul>
           </div>
           
           <div>
             <h4 className="font-semibold text-lg mb-6">Legal</h4>
             <ul className="space-y-4 text-white/70">
-              <li><a href="#" className="hover:text-white transition-colors">Terms of Service</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Privacy Policy</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Cookie Policy</a></li>
+              <li><Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link></li>
+              <li><Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/cookies" className="hover:text-white transition-colors">Cookie Policy</Link></li>
             </ul>
           </div>
 

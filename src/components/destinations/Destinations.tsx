@@ -7,10 +7,10 @@ import type { PageSummary } from "@/lib/travel/types";
 import { cn } from "@/lib/utils";
 import DestinationCard from "./DestinationCard";
 
-export default function Destinations({ destinations }: { destinations: PageSummary[] }) {
+export default function Destinations({ destinations, countries = [] }: { destinations: PageSummary[]; countries?: PageSummary[] }) {
   const [activeTab, setActiveTab] = useState("all");
   const tabs = ["all", ...new Set(destinations.map(d => d.country))];
-  const visible = destinations.filter(d => activeTab === "all" || d.country === activeTab).slice(0, 8);
+  const visible = activeTab === "all" ? destinations : destinations.filter(d => d.country === activeTab);
 
   return (
     <section id="destinations" className="py-16 relative w-full">
@@ -59,6 +59,15 @@ export default function Destinations({ destinations }: { destinations: PageSumma
             Explore other options <ArrowUpRight size={18} />
           </Link>
         </div>
+        {countries.length > 0 && (
+          <nav aria-label="Browse by country" className="mt-8 flex flex-wrap justify-center gap-3">
+            {countries.map((c) => (
+              <Link key={c.path} href={c.path} className="rounded-full border border-[var(--vintage-grape)]/15 bg-white px-5 py-2.5 text-sm font-semibold hover:border-[var(--coral-glow)] hover:text-[var(--coral-glow)] transition-colors">
+                {c.name} holidays
+              </Link>
+            ))}
+          </nav>
+        )}
       </div>
     </section>
   );

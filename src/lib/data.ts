@@ -35,7 +35,7 @@ export const MARQUEE_ITEMS = [
     id: 1,
     title: "Amalfi Coast Retreat",
     desc: "5 days of sun and pasta.",
-    image: "https://picsum.photos/seed/1633519842417-640a4e7e7826/800/1000",
+    image: "https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?q=80&w=600&auto=format&fit=crop",
   },
   {
     id: 2,
@@ -48,7 +48,7 @@ export const MARQUEE_ITEMS = [
     id: 3,
     title: "Swiss Alps Adventure",
     desc: "Skiing and hot chocolate.",
-    image: "https://picsum.photos/seed/1533202359483-e02fb87a19bb/800/1000",
+    image: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?q=80&w=600&auto=format&fit=crop",
   },
   {
     id: 4,
@@ -89,7 +89,7 @@ export const MARQUEE_ITEMS = [
     id: 9,
     title: "Parisian Romance",
     desc: "Eiffel tower and croissants.",
-    image: "https://picsum.photos/seed/1502602898657-3e907a5ea58e/800/1000",
+    image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=600&auto=format&fit=crop",
   },
   {
     id: 10,
@@ -230,7 +230,7 @@ export const DESTINATIONS = {
     {
       id: 1,
       name: "Paris, France",
-      image: "https://picsum.photos/seed/1502602898657-3e907a5ea58e/800/1000",
+      image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=600&auto=format&fit=crop",
       desc: "City of Light",
       q1: "7°C / 50mm",
       q2: "15°C / 55mm",
@@ -251,7 +251,7 @@ export const DESTINATIONS = {
     {
       id: 3,
       name: "Swiss Alps",
-      image: "https://picsum.photos/seed/1533202359483-e02fb87a19bb/800/1000",
+      image: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?q=80&w=600&auto=format&fit=crop",
       desc: "Majestic peaks",
       q1: "-2°C / 70mm",
       q2: "10°C / 90mm",
@@ -272,7 +272,7 @@ export const DESTINATIONS = {
     {
       id: 5,
       name: "London, UK",
-      image: "https://picsum.photos/seed/1513635269975-5969336cd113/800/1000",
+      image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=600&auto=format&fit=crop",
       desc: "Historic capital",
       q1: "7°C / 45mm",
       q2: "14°C / 45mm",
@@ -282,7 +282,7 @@ export const DESTINATIONS = {
     {
       id: 6,
       name: "Barcelona, Spain",
-      image: "https://picsum.photos/seed/1583422409516-2895a77ef2dd/800/1000",
+      image: "https://images.unsplash.com/photo-1583422409516-2895a77ef2dd?q=80&w=600&auto=format&fit=crop",
       desc: "Gaudí and tapas",
       q1: "12°C / 40mm",
       q2: "18°C / 45mm",
@@ -371,7 +371,7 @@ export const DESTINATIONS = {
     {
       id: 6,
       name: "Bangkok, Thailand",
-      image: "https://picsum.photos/seed/1508009603885-24740263f972/800/1000",
+      image: "https://images.unsplash.com/photo-1508009603885-50cf7c579365?q=80&w=600&auto=format&fit=crop",
       desc: "Bustling streets",
       q1: "29°C / 30mm",
       q2: "31°C / 150mm",
@@ -392,7 +392,7 @@ export const DESTINATIONS = {
     {
       id: 8,
       name: "Hanoi, Vietnam",
-      image: "https://picsum.photos/seed/1509030450973-1081512992b8/800/1000",
+      image: "https://images.unsplash.com/photo-1555921015-5532091f6026?q=80&w=600&auto=format&fit=crop",
       desc: "Lakes and pagodas",
       q1: "18°C / 30mm",
       q2: "27°C / 180mm",

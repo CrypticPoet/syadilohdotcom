@@ -10,9 +10,9 @@ export default function Navbar({ onStartPlanning }: { onStartPlanning?: () => vo
   return (
     <nav className="absolute top-4 left-1/2 -translate-x-1/2 w-[95%] max-w-7xl z-50">
       <div className="bg-white/70 backdrop-blur-md border border-white/20 rounded-full px-6 py-4 flex items-center justify-between shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
-        <div className="text-2xl font-heading font-semibold text-[var(--coral-glow)]">
+        <Link href="/" className="text-2xl font-heading font-semibold text-[var(--coral-glow)]">
           syadiloh.com
-        </div>
+        </Link>
         
         {/* Desktop Links */}
         <div className="hidden md:flex items-center gap-8 font-medium">

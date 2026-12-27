@@ -7,7 +7,11 @@ import { SITE_URL } from "@/lib/travel/repository";
 type Props = { params: Promise<{ page: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { page } = await params;
-  return { title: `Holiday destinations – page ${page} | Syadiloh`, alternates: { canonical: `${SITE_URL}/holidays/browse/${page}` } };
+  return {
+    title: `Holiday destinations – page ${page} | Syadiloh`,
+    alternates: { canonical: `${SITE_URL}/holidays/browse/${page}` },
+    robots: { index: false, follow: true },
+  };
 }
 async function Directory({ params }: Props) {
   const { page } = await params;

@@ -9,7 +9,7 @@ import FaqSection from "@/components/faq/FaqSection";
 import Footer from "@/components/common/Footer";
 import ChatScreen from "@/components/chat/ChatScreen";
 
-export default function HomeLanding({ destinations }: { destinations: PageSummary[] }) {
+export default function HomeLanding({ destinations, countries = [] }: { destinations: PageSummary[]; countries?: PageSummary[] }) {
   const [isChatOpen, setIsChatOpen] = useState(false);
   const [initialQuery, setInitialQuery] = useState("");
 
@@ -37,7 +37,7 @@ export default function HomeLanding({ destinations }: { destinations: PageSummar
       <Navbar onStartPlanning={() => handleStartChat("")} />
       <Hero onStartChat={handleStartChat} />
       <Features />
-      <Destinations destinations={destinations} />
+      <Destinations destinations={destinations} countries={countries} />
       <FaqSection />
       <Footer onStartPlanning={() => handleStartChat("")} />
     </main>
