@@ -1,6 +1,6 @@
 # Social studio pilot
 
-One panel at `/admin/social` runs inside Syadiloh. It manages two brands. Guide publication can write real website pages. Social approval only records a decision. There is no Meta connection, ad spend, schedule or automatic daily generation.
+One panel at `/admin/social` runs inside Syadiloh. It manages two brands. Guide publication can write real website pages. Social approval only records a decision. Meta delivery and ad spend are disabled. Hosted scheduling creates drafts for admin review.
 
 ## Run the demo locally
 
@@ -52,6 +52,12 @@ Syadiloh's website and `/admin/social` share one Next.js app. The same Vercel de
 
 The daemon persists the most recent 256 cached storyboard and artwork results of up to 1 MB each in PostgreSQL. A temporary image filesystem is used for rendering. Vercel daemon images receive runtime environment variables from the project. `.env` and `.env.social` are local files and are excluded from the container build context.
 
+### Daily scheduling
+
+Vercel invokes `/api/social/cron` once per UTC day during the 08:00 hour. Set the project’s Production `CRON_SECRET` so Vercel can authenticate the request. The route queues two campaigns per brand in one database transaction. Repeat invocations on the same UTC day return without creating drafts. The daemon creates one Reel and promo image per campaign and sends both to review.
+
+Guides with no associated draft come first within each brand. The scheduler rotates least recently used guides after covering the catalogue. Manually created drafts also count toward coverage, and editors can create manual variations for any guide. Published studio guides are eligible immediately on the next run. Refresh the catalogue with `npm run social:sync` and deploy it to include guides published through the source repositories.
+
 ### Optional guide publishing
 
 Keep `SOCIAL_PUBLISH` unset for review-only demos. To enable real Syadiloh guide publication, set it to `1` in the Syadiloh project. For Sthgilf, deploy the approved-guide endpoint to the existing Sthgilf project. Apply `../sthgilf.com/scripts/social-guides.sql` to its isolated `SOCIAL_GUIDE_DATABASE_URL`. Set `STHGILF_PUBLISH_TOKEN` to the same generated value in both projects, and set `STHGILF_PUBLISH_URL=https://www.sthgilf.com/api/social/guides` in Syadiloh. Keep previews isolated from production publishing and databases.
@@ -60,7 +66,7 @@ For an existing self-hosted worker or CI setup, use `npm run social:worker` for 
 
 ### Pilot limits and maintenance
 
-- The worker reports provider errors. Use provider dashboards to view remaining allowances. Images and the Reel are stored privately. The pilot stores up to 150 posts, 60 guides and 100 MB of media. Each served file must fit within 4 MB for [Vercel function responses](https://vercel.com/docs/functions/limitations). Back up both databases before maintenance. Published Syadiloh guides depend on the studio state row.
+- The worker reports provider errors. Use provider dashboards to view remaining allowances. Images and the Reel are stored privately. The queue is paginated and media accumulates against the database plan’s storage allowance. Each served file must fit within 4 MB for [Vercel function responses](https://vercel.com/docs/functions/limitations). Back up both databases before maintenance. Published Syadiloh guides depend on the studio state row.
 - Local data lives under `.social-pilot/` or `SOCIAL_DATA_DIR`. Stop the launcher before backing up this folder. The existing SQLite queue is read on first use. Local approvals and media are separate from hosted state.
 - Run `npm run social:sync` with both repositories alongside each other after publishing snapshot changes. Review and commit `content/social/catalogue.json` and `content/social/guides.json`. Redeploy the web project and refresh the worker. Existing posts retain source facts. New studio guides appear directly from the database.
 - Run `npm run test:social` for access, limits, sources, guide publishing, state transitions and images. `SOCIAL_TEST_VIDEO=1 npm run test:social` also encodes and probes the example videos. With `SOCIAL_TEST_REMOTION=1 npm run test:social`, the suite also renders and probes a real Remotion export using simulated provider responses. See [the engineering plan](implementation.md) for the subsequent Meta integration.

@@ -4,6 +4,7 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
+import ffmpeg from "@ffmpeg-installer/ffmpeg";
 import ffprobe from "@ffprobe-installer/ffprobe";
 import sharp from "sharp";
 import { generateCampaign } from "../src/lib/social/pipeline";
@@ -159,6 +160,34 @@ test(
       ],
       [1080, 1920, "30/1", 450, 15],
     );
+    const boundaries = [89, 90, 179, 180, 269, 270, 359, 360];
+    const selection = boundaries
+      .map((frame) => "eq(n\\," + frame + ")")
+      .join("+");
+    const rgb = execFileSync(ffmpeg.path, [
+      "-loglevel",
+      "error",
+      "-i",
+      join(dir, "reel.mp4"),
+      "-vf",
+      "select=" + selection + ",scale=1:1",
+      "-vsync",
+      "0",
+      "-pix_fmt",
+      "rgb24",
+      "-f",
+      "rawvideo",
+      "pipe:1",
+    ]);
+    assert.equal(rgb.length, boundaries.length * 3);
+    for (const [i, frame] of boundaries.entries()) {
+      assert.ok(
+        [255, 241, 216].every(
+          (value, channel) => Math.abs(rgb[i * 3 + channel] - value) < 12,
+        ),
+        "Cream fade at frame " + frame,
+      );
+    }
     const retried = await generateCampaign(job, [], dir, cache);
     assert.deepEqual(retried.fallbackScenes, []);
     assert.equal(boards, 1);

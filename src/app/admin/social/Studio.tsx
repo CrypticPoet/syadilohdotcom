@@ -241,7 +241,7 @@ function GuideReview({
   const [confirm, set] = useState(false);
   const live = g.status === "published",
     pending = g.status === "publishing";
-  const linked = data.posts.some((p) => p.brief.input.guide === g.id);
+  const linked = data.linkedGuideIds.includes(g.id);
   return (
     <div className={styles.composer}>
       <small>
@@ -809,6 +809,8 @@ export default function Studio({ initial }: { initial: StudioData }) {
   const [data, setData] = useState(initial);
   const [tab, setTab] = useState(0);
   const [selected, setSelected] = useState("");
+  const [inspected, setInspected] = useState<Draft>();
+  const [page, setPage] = useState(0);
   const [creating, create] = useState(false);
   const [guideId, setGuideId] = useState("");
   const reviewing = data.guides.find((g) => g.id === guideId);
@@ -817,28 +819,45 @@ export default function Studio({ initial }: { initial: StudioData }) {
   const [error, fail] = useState("");
   const [notice, notify] = useState("");
   const [busy, setBusy] = useState(false);
-  const active = data.posts.find((p) => p.id === selected);
-  const working = data.posts.some(pending);
+  const active =
+    data.posts.find((p) => p.id === selected) ??
+    (inspected?.id === selected ? inspected : undefined);
+  const working = data.pending;
+  const resource =
+    endpoint +
+    "?" +
+    new URLSearchParams({
+      status: tab === 1 ? "approved" : "review",
+      brand,
+      format: kind,
+      page: String(page),
+    });
   useEffect(() => {
-    if (!working || busy) return;
+    if (busy) return;
     const controller = new AbortController();
-    const timer = setInterval(
-      async () => {
-        try {
-          const response = await fetch(endpoint, { signal: controller.signal });
-          if (response.ok) setData(await response.json());
-          else if (response.status === 404) window.location.reload();
-        } catch {
-          if (!controller.signal.aborted) fail("Could not refresh the queue.");
+    async function refresh() {
+      try {
+        const response = await fetch(resource, { signal: controller.signal });
+        if (response.ok) {
+          const next = await response.json();
+          if (!controller.signal.aborted) setData(next);
+        } else if (response.status === 404) {
+          window.location.reload();
         }
-      },
-      data.admin === "local" ? 1600 : 5000,
+      } catch {
+        if (!controller.signal.aborted) fail("Could not refresh the queue.");
+      }
+    }
+    void refresh();
+    const timer = setInterval(
+      refresh,
+      working ? (data.admin === "local" ? 1600 : 5000) : 30000,
     );
     return () => {
       clearInterval(timer);
       controller.abort();
     };
-  }, [working, busy, data.admin]);
+  }, [resource, working, busy, data.admin]);
   useEffect(() => {
     if (!notice) return;
     const id = setTimeout(() => notify(""), 4000);
@@ -846,16 +865,34 @@ export default function Studio({ initial }: { initial: StudioData }) {
   }, [notice]);
   function close() {
     setSelected("");
+    setInspected(undefined);
     setGuideId("");
     create(false);
     fail("");
+  }
+  async function inspect(id: string) {
+    const local = data.posts.find((p) => p.id === id);
+    if (local) {
+      setSelected(id);
+      return;
+    }
+    fail("");
+    const response = await fetch(
+      endpoint + "?id=" + encodeURIComponent(id),
+    ).catch(() => null);
+    if (!response?.ok) {
+      fail("Could not open this draft.");
+      return;
+    }
+    setInspected(await response.json());
+    setSelected(id);
   }
   const send: Send = async (payload, onGuide) => {
     if (busy) return false;
     setBusy(true);
     fail("");
     try {
-      const res = await fetch(endpoint, {
+      const res = await fetch(resource, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
@@ -867,12 +904,13 @@ export default function Studio({ initial }: { initial: StudioData }) {
       const body = await res.json();
       if (!res.ok) {
         if (res.status === 409) {
-          setData(await (await fetch(endpoint)).json());
+          setData(await (await fetch(resource)).json());
         }
         fail(body.error);
         return false;
       }
       setData(body);
+      if (body.post?.id === selected) setInspected(body.post);
       if (body.guide) {
         onGuide?.(body.guide);
         return true;
@@ -883,6 +921,7 @@ export default function Studio({ initial }: { initial: StudioData }) {
       }
       if (creating) {
         setTab(0);
+        setPage(0);
         filter("all");
         format("all");
       }
@@ -902,7 +941,6 @@ export default function Studio({ initial }: { initial: StudioData }) {
       setBusy(false);
     }
   };
-  const drafts = data.posts.filter((p) => p.status !== "approved");
   const visible = data.posts.filter(
     (p) =>
       (tab === 1) === (p.status === "approved") &&
@@ -931,13 +969,14 @@ export default function Studio({ initial }: { initial: StudioData }) {
                 aria-pressed={tab === i}
                 onClick={() => {
                   setTab(i);
+                  setPage(0);
                   filter("all");
                   format("all");
                 }}
               >
                 <Icon />
                 {name}
-                {!i && <b>{drafts.length}</b>}
+                {!i && <b>{data.reviewCount}</b>}
               </button>
             ))}
           </nav>
@@ -978,7 +1017,10 @@ export default function Studio({ initial }: { initial: StudioData }) {
                 {["all", "syadiloh", "sthgilf"].map((b) => (
                   <button
                     key={b}
-                    onClick={() => filter(b)}
+                    onClick={() => {
+                      filter(b);
+                      setPage(0);
+                    }}
                     aria-pressed={brand === b}
                   >
                     {b === "all" ? "All brands" : b}
@@ -988,7 +1030,10 @@ export default function Studio({ initial }: { initial: StudioData }) {
               <select
                 aria-label="Media format"
                 value={kind}
-                onChange={(e) => format(e.target.value)}
+                onChange={(e) => {
+                  format(e.target.value);
+                  setPage(0);
+                }}
               >
                 <option value="all">All formats</option>
                 <option value="image">Images</option>
@@ -1039,6 +1084,7 @@ export default function Studio({ initial }: { initial: StudioData }) {
                     <span className={styles.info}>
                       <span className={styles.brand}>
                         {brand}
+                        {p.scheduledDay ? " · Daily draft" : ""}
                         <span>
                           {(p.targets.length ? p.targets : channels).map(
                             (c) => (
@@ -1064,6 +1110,27 @@ export default function Studio({ initial }: { initial: StudioData }) {
                 );
               })}
             </div>
+            {data.pageCount > 1 && (
+              <div className={styles.pagination}>
+                <button
+                  className={styles.secondary}
+                  disabled={data.page === 0}
+                  onClick={() => setPage(data.page - 1)}
+                >
+                  Previous
+                </button>
+                <span>
+                  Page {data.page + 1} of {data.pageCount}
+                </span>
+                <button
+                  className={styles.secondary}
+                  disabled={data.page + 1 >= data.pageCount}
+                  onClick={() => setPage(data.page + 1)}
+                >
+                  Next
+                </button>
+              </div>
+            )}
             {!visible.length && (
               <p className={styles.empty}>No posts in this view.</p>
             )}
@@ -1077,7 +1144,7 @@ export default function Studio({ initial }: { initial: StudioData }) {
                   if (data.guides.some((g) => g.id === e.id)) {
                     setGuideId(e.id);
                     create(true);
-                  } else setSelected(e.id);
+                  } else void inspect(e.id);
                 }}
               >
                 <strong>{e.title}</strong>

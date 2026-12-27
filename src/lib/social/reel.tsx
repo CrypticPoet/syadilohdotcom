@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import {
   AbsoluteFill,
   Composition,
+  Easing,
   Html5Audio,
   Img,
   Sequence,
@@ -53,6 +54,8 @@ const defaults: ReelProps = {
 };
 
 const footer = "#fff6e8";
+const sceneFrames = 90;
+const fadeFrames = 8;
 const centered: CSSProperties = {
   position: "absolute",
   textAlign: "center",
@@ -129,6 +132,23 @@ function Scene({
   const start = interpolate(frame, [0, 10], [0, 1], {
     extrapolateRight: "clamp",
   });
+  const ease = {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.inOut(Easing.sin),
+  } as const;
+  const fadeIn =
+    step > 0 ? interpolate(frame, [0, fadeFrames], [1, 0], ease) : 0;
+  const fadeOut =
+    step < 4
+      ? interpolate(
+          frame,
+          [sceneFrames - fadeFrames - 1, sceneFrames - 1],
+          [0, 1],
+          ease,
+        )
+      : 0;
+  const wash = still ? 0 : Math.max(fadeIn, fadeOut);
   const artTop = still ? 382 : 648;
   const artBottom = still ? 184 : 0;
   return (
@@ -243,6 +263,9 @@ function Scene({
           </span>
         </div>
       )}
+      {!!wash && (
+        <AbsoluteFill style={{ background: "#fff1d8", opacity: wash }} />
+      )}
     </AbsoluteFill>
   );
 }
@@ -259,8 +282,8 @@ const Reel = (props: ReelProps) => (
     {[0, 1, 2, 3, 4].map((step) => (
       <Sequence
         key={step}
-        from={step * 90}
-        durationInFrames={90}
+        from={step * sceneFrames}
+        durationInFrames={sceneFrames}
         premountFor={15}
         name={
           ["Hook", "Highlight 1", "Highlight 2", "Highlight 3", "CTA"][step]

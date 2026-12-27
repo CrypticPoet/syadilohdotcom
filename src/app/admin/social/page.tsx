@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import styles from "./studio.module.css";
 import { hostedAccess, identity } from "@/lib/social/access";
 import { withStudio } from "@/lib/social/hosted";
+import { queueView } from "@/lib/social/queue-view";
 import Studio from "./Studio";
 
 export const metadata = {
@@ -45,7 +46,13 @@ async function Queue({ searchParams }: Props) {
       </div>
     );
   }
-  return <Studio initial={await withStudio(admin, (s) => s.list())} />;
+  return (
+    <Studio
+      initial={await withStudio(admin, (s) =>
+        s.list(queueView.parse({ status: "review" })),
+      )}
+    />
+  );
 }
 export default function Page(props: Props) {
   return (

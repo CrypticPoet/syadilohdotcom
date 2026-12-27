@@ -347,6 +347,7 @@ export type Draft = {
   note: string;
   mediaVersion: number;
   pipeline?: "remotion";
+  scheduledDay?: string;
   campaign?: Campaign;
   imageRevisions?: Record<number, string>;
   targets: Channel[];
@@ -360,6 +361,11 @@ export type Activity = {
 export type StudioData = {
   posts: Draft[];
   events: Activity[];
+  page: number;
+  pageCount: number;
+  reviewCount: number;
+  pending: boolean;
+  linkedGuideIds: string[];
   guides: Guide[];
   admin: string;
   generationNotice?: string;

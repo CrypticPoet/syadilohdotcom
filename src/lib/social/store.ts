@@ -1,5 +1,7 @@
 import { createHash } from "node:crypto";
 import { catalogue, editorial, guideByUrl, type Guide } from "./guides";
+import { dailyGuides, scheduledBrief, socialBrands } from "./schedule";
+import { queuePage, type QueueView } from "./queue-view";
 import type { Campaign } from "./storyboard";
 import type { Activity, RequestSpec } from "./brief";
 import { mkdirSync } from "node:fs";
@@ -76,6 +78,7 @@ export type State = {
   events: Activity[];
   guides: Guide[];
   generationNotice?: { message: string; day: string };
+  lastScheduledDay?: string;
 };
 export type Db = {
   read: <T>(fn: (state: State) => T) => T;
@@ -113,11 +116,12 @@ export function studio(db: Db, admin = "local") {
     record(s, p.id, p.brief.title, action);
     return structuredClone(p);
   }
-  function add(s: State, input: RequestSpec, demo = false) {
-    if (s.posts.length >= 150)
-      throw new Limit(
-        "Pilot full. Archive the pilot before adding more posts.",
-      );
+  function add(
+    s: State,
+    input: RequestSpec,
+    demo = false,
+    scheduledDay?: string,
+  ) {
     if (!demo) {
       const guide = input.guideUrl
         ? guideByUrl(input.guideUrl, s.guides)
@@ -133,6 +137,7 @@ export function studio(db: Db, admin = "local") {
     }
     const p: Draft = {
       pipeline: demo ? undefined : "remotion",
+      scheduledDay,
       id: randomUUID(),
       created: Date.now(),
       mediaVersion: 0,
@@ -144,11 +149,22 @@ export function studio(db: Db, admin = "local") {
       targets: [],
     };
     s.posts.unshift(p);
-    return save(s, p, "Queued for rendering");
+    return save(
+      s,
+      p,
+      scheduledDay ? "Scheduled for rendering" : "Queued for rendering",
+    );
   }
-  function list(): StudioData {
+  function list(view?: QueueView): StudioData {
     return db.read((s) => ({
-      posts: s.posts,
+      ...(view
+        ? queuePage(s.posts, view)
+        : { posts: s.posts, page: 0, pageCount: 1 }),
+      linkedGuideIds: [...new Set(s.posts.map((p) => p.brief.input.guide))],
+      reviewCount: s.posts.filter((p) => p.status !== "approved").length,
+      pending: s.posts.some(
+        (p) => p.status === "queued" || p.status === "rendering",
+      ),
       events: s.events,
       guides: s.guides,
       admin,
@@ -287,6 +303,24 @@ export function studio(db: Db, admin = "local") {
       throw new Conflict("Action unavailable");
     });
   }
+  function scheduleDaily(at = new Date()) {
+    const day = at.toISOString().slice(0, 10);
+    return db.write((s) => {
+      if (s.lastScheduledDay && s.lastScheduledDay >= day) {
+        return { day, queued: [], alreadyScheduled: true };
+      }
+      const guides = [...catalogue, ...s.guides];
+      const selection = socialBrands.flatMap((brand) =>
+        dailyGuides(guides, s.posts, brand),
+      );
+      const used = new Set(s.posts.map((p) => p.brief.input.guide));
+      const queued = selection.map((g) =>
+        add(s, scheduledBrief(g, day, used.has(g.id)), false, day),
+      );
+      s.lastScheduledDay = day;
+      return { day, queued, alreadyScheduled: false };
+    });
+  }
   function claim() {
     return db.write((s) => {
       const p = s.posts
@@ -335,6 +369,7 @@ export function studio(db: Db, admin = "local") {
   return {
     list,
     run,
+    scheduleDaily,
     claim,
     complete,
     seed,

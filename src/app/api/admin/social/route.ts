@@ -1,12 +1,24 @@
 import { command, guideCommand, Conflict, Limit } from "@/lib/social/store";
 import { identity } from "@/lib/social/access";
 import { withStudio } from "@/lib/social/hosted";
+import { queueView } from "@/lib/social/queue-view";
 import type { Guide } from "@/lib/social/guides";
 const headers = { "Cache-Control": "private, no-store" };
 export async function GET(req: Request) {
   const admin = identity(req.headers);
   if (!admin) return new Response(null, { status: 404 });
-  return Response.json(await withStudio(admin, (s) => s.list()), { headers });
+  const params = new URL(req.url).searchParams;
+  const id = params.get("id");
+  if (id) {
+    const post = await withStudio(admin, (s) => s.get(id));
+    return post
+      ? Response.json(post, { headers })
+      : new Response(null, { status: 404 });
+  }
+  const view = queueView.parse(Object.fromEntries(params));
+  return Response.json(await withStudio(admin, (s) => s.list(view)), {
+    headers,
+  });
 }
 async function publishRoute(g: Guide) {
   const url = new URL(process.env.STHGILF_PUBLISH_URL!);
@@ -55,6 +67,9 @@ export async function POST(req: Request) {
       { status: 400 },
     );
   const cmd = parsed.data;
+  const view = queueView.parse(
+    Object.fromEntries(new URL(req.url).searchParams),
+  );
   try {
     let guide: Guide | undefined;
     if (cmd.action === "saveGuide")
@@ -77,13 +92,13 @@ export async function POST(req: Request) {
       return Response.json(
         await withStudio(
           admin,
-          (s) => ({ post: s.run(cmd), ...s.list() }),
+          (s) => ({ post: s.run(cmd), ...s.list(view) }),
           true,
         ),
         { headers },
       );
     return Response.json(
-      { guide, ...(await withStudio(admin, (s) => s.list())) },
+      { guide, ...(await withStudio(admin, (s) => s.list(view))) },
       { headers },
     );
   } catch (error) {

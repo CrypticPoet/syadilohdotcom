@@ -97,14 +97,10 @@ export async function uploadMedia(job: Draft, dir: string) {
   const sql = database();
   await sql.begin(async (tx) => {
     await tx`SELECT id FROM social_state WHERE id=1 FOR UPDATE`;
-    const [r] =
-      await tx`SELECT coalesce(sum(octet_length(bytes)),0) AS size FROM social_media`;
-    let size = Number(r.size);
     for (const file of files) {
       const bytes = await readFile(join(dir, file));
-      size += bytes.length;
-      if (bytes.length > 4_000_000 || size > 100_000_000)
-        throw new Limit("Pilot storage limit reached. Contact the developer.");
+      if (bytes.length > 4_000_000)
+        throw new Limit("The rendered file exceeds the 4 MB delivery limit.");
       await tx`INSERT INTO social_media(post_id,version,name,bytes) VALUES (${job.id},${job.version},${file},${bytes})`;
     }
   });

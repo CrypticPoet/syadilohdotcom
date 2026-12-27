@@ -750,3 +750,15 @@
   margin-left: 12px;
   color: var(--violet);
 }
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-block: 2rem 0;
+}
+.pagination button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}

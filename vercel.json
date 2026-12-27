@@ -4,9 +4,21 @@
     "social-renderer": {
       "root": ".",
       "entrypoint": "Dockerfile.social",
-      "instances": { "iad1": 0 },
-      "resources": { "requests": { "memory": "2Gi" } },
+      "instances": {
+        "iad1": 0
+      },
+      "resources": {
+        "requests": {
+          "memory": "2Gi"
+        }
+      },
       "terminationGracePeriodSeconds": 300
     }
-  }
+  },
+  "crons": [
+    {
+      "path": "/api/social/cron",
+      "schedule": "0 8 * * *"
+    }
+  ]
 }
